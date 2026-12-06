@@ -10,12 +10,13 @@ test('行程沒有重疊或遲到，也沒有個資', () => {
   const warnings = analyze(activities, deriveSegments(activities, []));
   assert.deepEqual(warnings, {});
   assert.deepEqual(findPrivacyIssues(trip), []);
-  const ballet = activities.find((item) => item.id === 'act-ballet');
+  assert.equal(activities.some((item) => item.id === 'act-ballet' || /芭蕾|Mixed Bill/.test(item.name)), false);
+  assert.equal(trip.expenses.some((item) => item.id === 'exp-ballet'), false);
+  assert.equal(trip.checklist.some((item) => item.id === 'chk-ballet'), false);
   const final = activities.find((item) => item.id === 'act-final');
-  assert.equal(ballet.locked, true);
-  assert.equal(ballet.start, '13:30');
   assert.equal(final.locked, true);
   assert.equal(final.start, '20:00');
+  assert.equal(activities.find((item) => item.id === 'act-opera-walk').placeId, 'place-opera');
   assert.equal(activities.find((item) => item.id === 'act-salome').optional, true);
   assert.equal(activities.some((item) => item.date === '2027-11-13' && /Salome/.test(item.name) && !item.optional), false);
   assert.equal(activities.find((item) => item.id === 'act-hobbiton').film.href.includes('hobbitontours.com'), true);
@@ -23,6 +24,7 @@ test('行程沒有重疊或遲到，也沒有個資', () => {
   assert.equal(trip.checklist.some((item) => item.id === 'chk-hobbiton'), true);
   assert.equal(trip.checklist.some((item) => item.id === 'chk-weta'), true);
   const ics = buildIcs(activities);
-  assert.match(ics, /DTSTART;TZID=Australia\/Sydney:20271113T133000/);
+  assert.doesNotMatch(ics, /芭蕾|Mixed Bill|20271113T133000/);
+  assert.match(ics, /DTSTART;TZID=Australia\/Sydney:20271113T200000/);
   assert.match(ics, /END:VCALENDAR/);
 });

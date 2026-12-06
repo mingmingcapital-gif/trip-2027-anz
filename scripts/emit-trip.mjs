@@ -45,8 +45,8 @@ const day = (id, date, timezone, title, city, glyph, glyphLabel, summary) => ({
 });
 const days = [
   day('day-20271111', '2027-11-11', 'Asia/Taipei', '台北出發', '台北', 'depart', '起飛日：飛機', '晚上華航直飛。這班尚未訂位。'),
-  day('day-20271112', '2027-11-12', 'Australia/Sydney', '抵雪梨', '雪梨', 'arrive', '抵達日：飛機', '中午前後抵雪梨。園區散步即可，導覽與芭蕾留到明天。《Salome》可看可不看。'),
-  day('day-20271113', '2027-11-13', 'Australia/Sydney', '決賽日', '雪梨', 'final', '決賽日：橄欖球與雪梨歌劇院', '下午芭蕾鎖定，晚上決賽鎖定。不要排 19:00 的《Salome》。'),
+  day('day-20271112', '2027-11-12', 'Australia/Sydney', '抵雪梨', '雪梨', 'arrive', '抵達日：飛機', '中午前後抵雪梨。歌劇院園區可以散步。《Salome》可看可不看。'),
+  day('day-20271113', '2027-11-13', 'Australia/Sydney', '決賽日', '雪梨', 'final', '決賽日：橄欖球與雪梨歌劇院', '下午空著，20:00 決賽鎖定。不要排 19:00 的《Salome》。'),
   day('day-20271114', '2027-11-14', 'Australia/Sydney', '飛往奧克蘭', '雪梨／奧克蘭', 'flight', '飛往奧克蘭的飛機', '上午是雪梨時間，下午起是紐西蘭時間，快 2 小時。時間軸對齊雪梨。'),
   day('day-20271115', '2027-11-15', 'Pacific/Auckland', '哈比村到羅托魯瓦', '馬塔馬塔／羅托魯瓦', 'hobbit', '哈比村圓門', '預設去哈比村再進羅托魯瓦。懷托摩改為可選，不要和直達路線同時算進同一段時間。'),
   day('day-20271116', '2027-11-16', 'Pacific/Auckland', '羅托魯瓦', '羅托魯瓦', 'steam', '羅托魯瓦地熱', '地熱與毛利文化，熱門場次要早訂。續住，不換城。'),
@@ -82,11 +82,10 @@ A({ id: 'act-flight-tpe-syd', dayId: 'day-20271111', date: '2027-11-11', start: 
 A({ id: 'act-arrive-syd', dayId: 'day-20271112', date: '2027-11-12', start: '12:15', durationMin: 70, timezone: SYD, category: 'transport', name: '抵達雪梨機場', placeId: 'place-syd-airport', notes: '草稿與 Trip.com 查到的直飛都約在 12:15 落地。入境與提行李是預留，不是時刻表。' });
 A({ id: 'act-syd-transfer', dayId: 'day-20271112', date: '2027-11-12', start: '13:40', durationMin: 50, timezone: SYD, category: 'transport', name: '前往市區', transport: go('train', 'place-syd-airport', 'place-syd-hotel'), notes: '預設搭機場線。費用併入下方「雪梨大眾運輸」待確認，這裡不另計。' });
 A({ id: 'act-hotel-syd', dayId: 'day-20271112', date: '2027-11-12', start: '14:45', durationMin: 60, timezone: SYD, category: 'lodging', name: '入住雪梨（市中心／環形碼頭）', placeId: 'place-syd-hotel', notes: '尚未訂房。若決賽散場優先，可改住奧林匹克公園，但歌劇院會比較遠。' });
-A({ id: 'act-opera-walk', dayId: 'day-20271112', date: '2027-11-12', start: '16:15', durationMin: 90, timezone: SYD, category: 'attraction', name: '歌劇院園區散步', placeId: 'place-opera', notes: '前庭、大台階與港邊步道可免費走。剛下飛機，導覽留到明天。' });
+A({ id: 'act-opera-walk', dayId: 'day-20271112', date: '2027-11-12', start: '16:15', durationMin: 90, timezone: SYD, category: 'attraction', name: '歌劇院園區散步', placeId: 'place-opera', notes: '前庭、大台階與港邊步道可免費走。這是外觀與園區，不是進場看演出。' });
 A({ id: 'act-salome', dayId: 'day-20271112', date: '2027-11-12', start: '19:00', durationMin: 120, timezone: SYD, category: 'attraction', name: 'SSO《Salome》', placeId: 'place-opera', optional: true, notes: '待決定。Concert Hall。不要改看 11/13 19:00，那會撞上決賽。120 分鐘是預留，不是節目單。票價未查。' });
 A({ id: 'act-tour', dayId: 'day-20271113', date: '2027-11-13', start: '10:00', durationMin: 75, timezone: SYD, category: 'attraction', name: '歌劇院一小時導覽', placeId: 'place-opera', optional: true, notes: '待決定。請提前 15 分到 Lower Concourse Welcome Centre。官網自 2027-04-01 起，一小時導覽成人提前訂 52 澳幣、當日 57；建築導覽提前 65。費用頁把 52 澳幣列為待決定。' });
 A({ id: 'act-lunch-opera', dayId: 'day-20271113', date: '2027-11-13', start: '12:00', durationMin: 60, timezone: SYD, category: 'food', name: '歌劇院附近午餐', placeId: 'place-opera', notes: '未訂位，金額未估。' });
-A({ id: 'act-ballet', dayId: 'day-20271113', date: '2027-11-13', start: '13:30', durationMin: 100, timezone: SYD, category: 'attraction', name: '澳洲芭蕾 Mixed Bill', placeId: 'place-opera', locked: true, notes: 'Joan Sutherland Theatre。約 100 分鐘，約 15:10 結束。看完不要留下用餐。票價草稿未附，不估算。' });
 A({ id: 'act-train-stadium', dayId: 'day-20271113', date: '2027-11-13', start: '16:15', durationMin: 50, timezone: SYD, category: 'transport', name: '火車前往體育場', transport: go('train', 'place-opera', 'place-stadium', ['walk', 'train', 'walk']), notes: '建議 16:00–16:30 出發。Central 轉 T7 到 Olympic Park。自 Central 約 30 分鐘，決賽日要再多留時間。不要開車。' });
 A({ id: 'act-final', dayId: 'day-20271113', date: '2027-11-13', start: '20:00', durationMin: 150, timezone: SYD, category: 'attraction', name: '橄欖球世界盃決賽', placeId: 'place-stadium', locked: true, notes: '20:00 開球。150 分鐘含預熱與頒獎的預留，散場可能更晚。已有 4 張票，金額與座位不記。' });
 A({ id: 'act-back-hotel', dayId: 'day-20271113', date: '2027-11-13', start: '23:00', durationMin: 60, timezone: SYD, category: 'transport', name: '回雪梨住宿', transport: go('train', 'place-stadium', 'place-syd-hotel', ['walk', 'train']), notes: '列車會擠。機場宵禁 23:00–06:00，今晚不飛。' });
@@ -176,7 +175,6 @@ const expenses = [
   exp({ id: 'exp-whale', name: '凱庫拉觀鯨', category: 'attraction', currency: 'NZD', scope: 'person', note: '未查當季票價。' }),
   exp({ id: 'exp-waitomo', name: '懷托摩洞穴', category: 'attraction', currency: 'NZD', scope: 'person', optional: true, note: '這天改為可選。未查價。' }),
   exp({ id: 'exp-geothermal', name: '羅托魯瓦地熱園區', category: 'attraction', currency: 'NZD', scope: 'person', note: '未查價。' }),
-  exp({ id: 'exp-ballet', name: '澳洲芭蕾 Mixed Bill', category: 'attraction', currency: 'AUD', scope: 'person', note: '時段已鎖定。草稿未附票價，不估算。' }),
   exp({ id: 'exp-rwc', name: '橄欖球世界盃決賽', category: 'attraction', currency: 'AUD', scope: 'group', note: '已有 4 張票。草稿未附金額與座位，不回填。' }),
   exp({ id: 'exp-salome', name: 'SSO《Salome》', category: 'attraction', currency: 'AUD', scope: 'person', optional: true, note: '11/12 19:00 待決定。未查票價。' }),
   exp({ id: 'exp-penguin', name: '奧馬魯企鵝', category: 'attraction', currency: 'NZD', scope: 'person', note: '時段與票價待查。' }),
@@ -208,7 +206,7 @@ const packing = [
   item('pack-layers', 'clothes', '薄長袖、短袖與長褲', 4, '11 月是晚春，白天通常不必厚重冬衣。'),
   item('pack-shoes', 'clothes', '好走的鞋', 4, '步道與港邊都會用到。'),
   item('pack-swim', 'clothes', '泳衣與拖鞋', 4, '若要泡溫泉。'),
-  item('pack-smart', 'clothes', '稍正式的上衣', 4, '芭蕾或晚餐可以穿。'),
+  item('pack-smart', 'clothes', '稍正式的上衣', 4, '若晚上想穿得整齊一點。'),
   item('pack-sun', 'clothes', '帽子、太陽眼鏡、防曬', 4, '湖區紫外線強。'),
   item('pack-warm', 'clothes', '保暖內層', 4, '庫克山與夜晚。'),
   item('pack-mount', 'road', '手機架與車充', 1, '導航用。'),
@@ -230,7 +228,7 @@ const packing = [
 
 const trip = {
   version: 1,
-  revision: '2026-12-06',
+  revision: '2026-12-06b',
   meta: {
     id: 'trip-2027-anz',
     name: '2027 澳紐兩週',
@@ -257,7 +255,7 @@ const trip = {
     '每日行程照「目前方案」：11/11 華航 23:50 直飛，約 11/12 12:15 到雪梨；11/14 紐航 11:50 到奧克蘭；11/26 06:45 紐航轉長榮離開基督城，約 21:25 到台北。',
     '機票比較頁的推薦列是另一種買法，不會自動改這本日曆。推薦回程是 11/27 凌晨到台北。',
     '四人機票查價寫在費用頁（2026-12-06 草稿）：華航 4,024.80 美元、紐航雪梨到奧克蘭 3,121.20 美元、回程 2,028.80 美元。一人大約的比較只放在機票比較頁。',
-    '11/13 13:30 芭蕾與 20:00 決賽的時間鎖定。票價與座位草稿沒寫，不估算、不回填。',
+    '11/13 20:00 決賽的時間鎖定。下午沒有排演出。票價與座位草稿沒寫，不估算、不回填。',
     '11/12 19:00《Salome》待決定。11/13 19:00 那場不排。',
     '歌劇院一小時導覽成人提前訂 52 澳幣，是草稿引述的 2027-04-01 起官網價格，整項待決定。',
     'NZeTA 以網路 23＋IVL 35＝58 紐幣／人計入。澳洲 ETA 沒有金額。',
@@ -286,7 +284,6 @@ const trip = {
     { id: 'chk-flights', text: '機票', done: false, meta: '尚未訂。一人價格見機票比較' },
     { id: 'chk-car', text: '紐西蘭租車', done: false, meta: '先問能否隨船' },
     { id: 'chk-ferry', text: '渡輪', done: false, meta: '週六班次易滿' },
-    { id: 'chk-ballet', text: '11/13 13:30 澳洲芭蕾', done: false, meta: '必要時再加 11/12《Salome》' },
     { id: 'chk-visa', text: '澳洲 ETA 與紐西蘭 NZeTA', done: false, meta: '出發前用官方管道' },
     { id: 'chk-licence', text: '國際駕照或駕照英譯本', done: false, meta: '駕駛都要，並帶原照' },
     { id: 'chk-hobbiton', text: '哈比村 Hobbiton', done: false, meta: '11/15，要提早訂' },
@@ -295,7 +292,6 @@ const trip = {
   links: [
     { title: '男子橄欖球世界盃 2027 決賽', href: 'https://www.rugbyworldcup.com/2027/en/match/ce721340-d1b9-4a98-aafc-1415614b35ef' },
     { title: '前往雪梨奧林匹克公園', href: 'https://transportnsw.info/travel-info/using-public-transport/getting-to-major-event-venues/getting-to-sydney-olympic-park' },
-    { title: '澳洲芭蕾 Mixed Bill', href: 'https://www.sydneyoperahouse.com/the-australian-ballet/2027-season/mixed-bill' },
     { title: 'SSO《Salome》', href: 'https://www.sydneyoperahouse.com/sydney-symphony-orchestra/2027-season/simone-young-conducts-salome' },
     { title: '雪梨歌劇院導覽', href: 'https://www.sydneyoperahouse.com/tours/sydney-opera-house-tour' },
     { title: 'NZTA 訪客開車', href: 'https://nzta.govt.nz/assets/resources/factsheets/56/docs/56-new-residents.pdf' },

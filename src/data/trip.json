@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": "2026-12-06",
+  "revision": "2026-12-06b",
   "meta": {
     "id": "trip-2027-anz",
     "name": "2027 澳紐兩週",
@@ -29,7 +29,7 @@
       "city": "雪梨",
       "glyph": "arrive",
       "glyphLabel": "抵達日：飛機",
-      "summary": "中午前後抵雪梨。園區散步即可，導覽與芭蕾留到明天。《Salome》可看可不看。"
+      "summary": "中午前後抵雪梨。歌劇院園區可以散步。《Salome》可看可不看。"
     },
     {
       "id": "day-20271113",
@@ -39,7 +39,7 @@
       "city": "雪梨",
       "glyph": "final",
       "glyphLabel": "決賽日：橄欖球與雪梨歌劇院",
-      "summary": "下午芭蕾鎖定，晚上決賽鎖定。不要排 19:00 的《Salome》。"
+      "summary": "下午空著，20:00 決賽鎖定。不要排 19:00 的《Salome》。"
     },
     {
       "id": "day-20271114",
@@ -553,7 +553,7 @@
       "cost": null,
       "transport": null,
       "film": null,
-      "notes": "前庭、大台階與港邊步道可免費走。剛下飛機，導覽留到明天。",
+      "notes": "前庭、大台階與港邊步道可免費走。這是外觀與園區，不是進場看演出。",
       "id": "act-opera-walk",
       "dayId": "day-20271112",
       "date": "2027-11-12",
@@ -616,24 +616,6 @@
       "timezone": "Australia/Sydney",
       "category": "food",
       "name": "歌劇院附近午餐",
-      "placeId": "place-opera"
-    },
-    {
-      "locked": true,
-      "optional": false,
-      "timeTentative": false,
-      "cost": null,
-      "transport": null,
-      "film": null,
-      "notes": "Joan Sutherland Theatre。約 100 分鐘，約 15:10 結束。看完不要留下用餐。票價草稿未附，不估算。",
-      "id": "act-ballet",
-      "dayId": "day-20271113",
-      "date": "2027-11-13",
-      "start": "13:30",
-      "durationMin": 100,
-      "timezone": "Australia/Sydney",
-      "category": "attraction",
-      "name": "澳洲芭蕾 Mixed Bill",
       "placeId": "place-opera"
     },
     {
@@ -2338,17 +2320,6 @@
       "optional": false,
       "amount": null,
       "status": "unconfirmed",
-      "id": "exp-ballet",
-      "name": "澳洲芭蕾 Mixed Bill",
-      "category": "attraction",
-      "currency": "AUD",
-      "scope": "person",
-      "note": "時段已鎖定。草稿未附票價，不估算。"
-    },
-    {
-      "optional": false,
-      "amount": null,
-      "status": "unconfirmed",
       "id": "exp-rwc",
       "name": "橄欖球世界盃決賽",
       "category": "attraction",
@@ -2530,7 +2501,7 @@
       "categoryId": "clothes",
       "name": "稍正式的上衣",
       "qty": 4,
-      "note": "芭蕾或晚餐可以穿。"
+      "note": "若晚上想穿得整齊一點。"
     },
     {
       "id": "pack-sun",
@@ -2668,7 +2639,7 @@
     "每日行程照「目前方案」：11/11 華航 23:50 直飛，約 11/12 12:15 到雪梨；11/14 紐航 11:50 到奧克蘭；11/26 06:45 紐航轉長榮離開基督城，約 21:25 到台北。",
     "機票比較頁的推薦列是另一種買法，不會自動改這本日曆。推薦回程是 11/27 凌晨到台北。",
     "四人機票查價寫在費用頁（2026-12-06 草稿）：華航 4,024.80 美元、紐航雪梨到奧克蘭 3,121.20 美元、回程 2,028.80 美元。一人大約的比較只放在機票比較頁。",
-    "11/13 13:30 芭蕾與 20:00 決賽的時間鎖定。票價與座位草稿沒寫，不估算、不回填。",
+    "11/13 20:00 決賽的時間鎖定。下午沒有排演出。票價與座位草稿沒寫，不估算、不回填。",
     "11/12 19:00《Salome》待決定。11/13 19:00 那場不排。",
     "歌劇院一小時導覽成人提前訂 52 澳幣，是草稿引述的 2027-04-01 起官網價格，整項待決定。",
     "NZeTA 以網路 23＋IVL 35＝58 紐幣／人計入。澳洲 ETA 沒有金額。",
@@ -2723,12 +2694,6 @@
       "meta": "週六班次易滿"
     },
     {
-      "id": "chk-ballet",
-      "text": "11/13 13:30 澳洲芭蕾",
-      "done": false,
-      "meta": "必要時再加 11/12《Salome》"
-    },
-    {
       "id": "chk-visa",
       "text": "澳洲 ETA 與紐西蘭 NZeTA",
       "done": false,
@@ -2761,10 +2726,6 @@
     {
       "title": "前往雪梨奧林匹克公園",
       "href": "https://transportnsw.info/travel-info/using-public-transport/getting-to-major-event-venues/getting-to-sydney-olympic-park"
-    },
-    {
-      "title": "澳洲芭蕾 Mixed Bill",
-      "href": "https://www.sydneyoperahouse.com/the-australian-ballet/2027-season/mixed-bill"
     },
     {
       "title": "SSO《Salome》",
