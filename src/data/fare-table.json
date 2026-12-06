@@ -1,0 +1,206 @@
+{
+  "asOf": "2026-12-06",
+  "note": "只列一人價格。沒有寫在機票比較頁上的欄位用 —。合計是頁上已寫的一人總價，不是把團體票再乘一次。",
+  "plans": [
+    {
+      "id": "ci-trip",
+      "name": "華航直飛雪梨來回（Trip.com）",
+      "recommended": true,
+      "rows": [
+        {
+          "airline": "華航 CI",
+          "segment": "11/11 23:50 台北 TPE → 11/12 12:15 雪梨 SYD",
+          "stops": "直飛",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": null,
+          "note": "來回票的去程。"
+        },
+        {
+          "airline": "華航 CI",
+          "segment": "11/26 22:10 雪梨 SYD → 11/27 04:20 台北 TPE",
+          "stops": "直飛",
+          "baggage": "2 件 23 公斤",
+          "changeFee": "新台幣 14,842 起",
+          "twd": 31656,
+          "usd": 1000,
+          "note": "這是來回票的一人價格，不是單段。11/27 出發同價。部分不可退。Trip.com，2026-12-06。"
+        },
+        {
+          "airline": "紐航",
+          "segment": "11/26 06:10 基督城 CHC → 07:50 雪梨 SYD",
+          "stops": "直飛",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": 208,
+          "note": "分開買的票。"
+        },
+        {
+          "airline": "紐航",
+          "segment": "11/14 11:50 雪梨 SYD → 奧克蘭 AKL",
+          "stops": "直飛",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": 780,
+          "note": "每種方案都要另外買。"
+        }
+      ],
+      "total": { "twd": null, "usd": 2000, "note": "頁上寫的一人合計約數。" }
+    },
+    {
+      "id": "ci-own",
+      "name": "自行查到的華航來回",
+      "recommended": false,
+      "rows": [
+        {
+          "airline": "華航 CI",
+          "segment": "台北 ⇄ 雪梨來回",
+          "stops": "—",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": 1626,
+          "note": "自己查到的來回一人價格。班次、行李、改票費都沒有一併記下。"
+        }
+      ],
+      "total": { "twd": null, "usd": 1626, "note": "只有這張來回票，未含基督城到雪梨、雪梨到奧克蘭。" }
+    },
+    {
+      "id": "pr",
+      "name": "菲航雪梨來回",
+      "recommended": false,
+      "rows": [
+        {
+          "airline": "菲航 PR",
+          "segment": "11/11 09:40 台北 TPE → 馬尼拉 → 11/12 09:45 雪梨 SYD",
+          "stops": "馬尼拉轉機約 10 小時",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": null,
+          "note": "單段價格沒有分開寫。"
+        },
+        {
+          "airline": "紐航",
+          "segment": "11/26 06:10 基督城 CHC → 07:50 雪梨 SYD",
+          "stops": "直飛",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": null,
+          "note": "另一張票。這段一人價格頁上沒有另寫。"
+        },
+        {
+          "airline": "菲航 PR",
+          "segment": "11/26 11:35 雪梨 SYD → 馬尼拉 → 20:00 台北 TPE",
+          "stops": "馬尼拉轉機 50 分",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": null,
+          "note": "—"
+        },
+        {
+          "airline": "紐航",
+          "segment": "11/14 11:50 雪梨 SYD → 奧克蘭 AKL",
+          "stops": "直飛",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": 780,
+          "note": "每種方案都要另外買。下面的合計是頁上的一人總價，不要再把 780 加一次。"
+        }
+      ],
+      "total": { "twd": null, "usd": 1883, "note": "頁上的一人總價。馬尼拉轉機 10 小時；前後段分開買。" }
+    },
+    {
+      "id": "tg",
+      "name": "泰航雪梨來回",
+      "recommended": false,
+      "rows": [
+        {
+          "airline": "泰航 TG",
+          "segment": "例如 13:55 台北 TPE → 曼谷（5 小時 45 分）→ 雪梨次日 11:55",
+          "stops": "曼谷轉機 5 小時 45 分",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": null,
+          "note": "頁上寫的是例子，不是唯一班次。單段價格沒有分開寫。"
+        },
+        {
+          "airline": "泰航 TG",
+          "segment": "10:00 雪梨 SYD → 曼谷 → 22:20 台北 TPE",
+          "stops": "曼谷轉機，停留時間未寫",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": null,
+          "note": "—"
+        },
+        {
+          "airline": "紐航",
+          "segment": "11/26 06:10 基督城 CHC → 雪梨 SYD",
+          "stops": "直飛",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": null,
+          "note": "另買。抵達時刻與單價頁上沒有寫。"
+        },
+        {
+          "airline": "紐航",
+          "segment": "11/14 11:50 雪梨 SYD → 奧克蘭 AKL",
+          "stops": "直飛",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": 780,
+          "note": "每種方案都要另外買。合計不要再加一次。"
+        }
+      ],
+      "total": { "twd": null, "usd": 2261, "note": "頁上的一人總價。轉機比菲航短，價格和目前方案差不多。" }
+    },
+    {
+      "id": "current",
+      "name": "目前方案",
+      "recommended": false,
+      "rows": [
+        {
+          "airline": "華航 CI",
+          "segment": "23:50 台北 TPE → 雪梨 SYD 次日中午前後",
+          "stops": "直飛",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": null,
+          "note": "頁上沒有寫這段的單獨一人價格，也沒有寫到雪梨的幾點幾分。"
+        },
+        {
+          "airline": "紐航＋長榮",
+          "segment": "11/26 06:45 基督城 CHC → 21:25 台北 TPE",
+          "stops": "2 轉，轉機點未寫",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": null,
+          "note": "不是直飛。"
+        },
+        {
+          "airline": "紐航",
+          "segment": "11/14 11:50 雪梨 SYD → 奧克蘭 AKL",
+          "stops": "直飛",
+          "baggage": "—",
+          "changeFee": "—",
+          "twd": null,
+          "usd": 780,
+          "note": "要另外買。合計不要再加一次。"
+        }
+      ],
+      "total": { "twd": null, "usd": 2294, "note": "頁上的一人總價。直飛去程最輕鬆，這一列最貴。" }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "queriedOn": "2026-12-06",
+  "nights": 2,
+  "adults": 4,
+  "stay": "2027-11-12 至 2027-11-14",
+  "landmarks": [
+    { "id": "syd", "name": "雪梨機場 SYD", "lat": -33.9399, "lng": 151.1753, "kind": "airport" },
+    { "id": "opera", "name": "雪梨歌劇院", "lat": -33.8568, "lng": 151.2153, "kind": "opera" },
+    { "id": "stadium", "name": "Stadium Australia", "lat": -33.8473, "lng": 151.0634, "kind": "stadium", "note": "Accor Stadium。11/13 20:00 決賽。" }
+  ],
+  "stays": [
+    {
+      "id": "epping",
+      "name": "Epping 日式小屋",
+      "area": "Epping",
+      "totalTwd": 10668,
+      "rating": 4.85,
+      "lat": -33.77634,
+      "lng": 151.05826,
+      "href": "https://www.airbnb.com/rooms/1376699195614291486",
+      "approx": false,
+      "reference": false
+    },
+    {
+      "id": "kingsgrove",
+      "name": "Kingsgrove 兩房",
+      "area": "Kingsgrove",
+      "totalTwd": 11761,
+      "rating": 4.88,
+      "lat": -33.9411,
+      "lng": 151.1068,
+      "href": "https://www.airbnb.com/rooms/566650879935557859",
+      "approx": false,
+      "reference": false
+    },
+    {
+      "id": "bankstown",
+      "name": "Bankstown 兩房公寓",
+      "area": "Bankstown",
+      "totalTwd": 12693,
+      "rating": 4.94,
+      "lat": -33.91717,
+      "lng": 151.0314,
+      "href": "https://www.airbnb.com/rooms/1217911415882602890",
+      "approx": false,
+      "reference": false
+    },
+    {
+      "id": "mascot",
+      "name": "Mascot 兩房公寓",
+      "area": "Mascot",
+      "totalTwd": 17200,
+      "rating": 5,
+      "lat": -33.9235,
+      "lng": 151.1903,
+      "href": "https://www.airbnb.com/rooms/1774859661244217642",
+      "approx": false,
+      "reference": false
+    },
+    {
+      "id": "chatswood",
+      "name": "Chatswood 兩房公寓",
+      "area": "Chatswood",
+      "totalTwd": 17787,
+      "rating": 4.76,
+      "lat": -33.79551,
+      "lng": 151.18576,
+      "href": "https://www.airbnb.com/rooms/1108400928777462305",
+      "approx": false,
+      "reference": false
+    },
+    {
+      "id": "wentworth",
+      "name": "Wentworth Point「Rivi Retreat」",
+      "area": "Wentworth Point",
+      "totalTwd": 20683,
+      "rating": null,
+      "lat": -33.828,
+      "lng": 151.074,
+      "href": null,
+      "approx": true,
+      "reference": false,
+      "note": "在奧林匹克公園旁，是離球場最近的平價選項。"
+    },
+    {
+      "id": "millers",
+      "name": "Millers Point 港灣大橋旁兩房",
+      "area": "Millers Point",
+      "totalTwd": 20160,
+      "rating": 4.74,
+      "lat": -33.859,
+      "lng": 151.204,
+      "href": null,
+      "approx": true,
+      "reference": false
+    },
+    {
+      "id": "lidcombe",
+      "name": "Lidcombe「Stadium-Side Cosy 2BR」",
+      "area": "Lidcombe",
+      "totalTwd": 94171,
+      "rating": null,
+      "lat": -33.864,
+      "lng": 151.048,
+      "href": null,
+      "approx": true,
+      "reference": true,
+      "note": "球場旁的賽事價，只供參考。"
+    }
+  ]
+}

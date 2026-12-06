@@ -1,0 +1,2775 @@
+{
+  "version": 1,
+  "revision": "2026-12-06b",
+  "meta": {
+    "id": "trip-2027-anz",
+    "name": "2027 澳紐兩週",
+    "destinations": "雪梨、紐西蘭北島與南島東岸",
+    "travelers": 4,
+    "nights": 14,
+    "startDate": "2027-11-11",
+    "endDate": "2027-11-26"
+  },
+  "days": [
+    {
+      "id": "day-20271111",
+      "date": "2027-11-11",
+      "timezone": "Asia/Taipei",
+      "title": "台北出發",
+      "city": "台北",
+      "glyph": "depart",
+      "glyphLabel": "起飛日：飛機",
+      "summary": "晚上華航直飛。這班尚未訂位。"
+    },
+    {
+      "id": "day-20271112",
+      "date": "2027-11-12",
+      "timezone": "Australia/Sydney",
+      "title": "抵雪梨",
+      "city": "雪梨",
+      "glyph": "arrive",
+      "glyphLabel": "抵達日：飛機",
+      "summary": "中午前後抵雪梨。歌劇院園區可以散步。《Salome》可看可不看。"
+    },
+    {
+      "id": "day-20271113",
+      "date": "2027-11-13",
+      "timezone": "Australia/Sydney",
+      "title": "決賽日",
+      "city": "雪梨",
+      "glyph": "final",
+      "glyphLabel": "決賽日：橄欖球與雪梨歌劇院",
+      "summary": "下午空著，20:00 決賽鎖定。不要排 19:00 的《Salome》。"
+    },
+    {
+      "id": "day-20271114",
+      "date": "2027-11-14",
+      "timezone": "Australia/Sydney",
+      "title": "飛往奧克蘭",
+      "city": "雪梨／奧克蘭",
+      "glyph": "flight",
+      "glyphLabel": "飛往奧克蘭的飛機",
+      "summary": "上午是雪梨時間，下午起是紐西蘭時間，快 2 小時。時間軸對齊雪梨。"
+    },
+    {
+      "id": "day-20271115",
+      "date": "2027-11-15",
+      "timezone": "Pacific/Auckland",
+      "title": "哈比村到羅托魯瓦",
+      "city": "馬塔馬塔／羅托魯瓦",
+      "glyph": "hobbit",
+      "glyphLabel": "哈比村圓門",
+      "summary": "預設去哈比村再進羅托魯瓦。懷托摩改為可選，不要和直達路線同時算進同一段時間。"
+    },
+    {
+      "id": "day-20271116",
+      "date": "2027-11-16",
+      "timezone": "Pacific/Auckland",
+      "title": "羅托魯瓦",
+      "city": "羅托魯瓦",
+      "glyph": "steam",
+      "glyphLabel": "羅托魯瓦地熱",
+      "summary": "地熱與毛利文化，熱門場次要早訂。續住，不換城。"
+    },
+    {
+      "id": "day-20271117",
+      "date": "2027-11-17",
+      "timezone": "Pacific/Auckland",
+      "title": "陶波",
+      "city": "陶波",
+      "glyph": "lake",
+      "glyphLabel": "陶波湖與瀑布",
+      "summary": "車程短。不把湯加里羅橫貫排進今天。"
+    },
+    {
+      "id": "day-20271118",
+      "date": "2027-11-18",
+      "timezone": "Pacific/Auckland",
+      "title": "南下威靈頓",
+      "city": "沙漠公路／威靈頓",
+      "glyph": "volcano",
+      "glyphLabel": "沙漠公路上的火山",
+      "summary": "全程最長的一天。沙漠公路可遠眺 Ngauruhoe。瀑布與瑞文德爾是可選岔路。"
+    },
+    {
+      "id": "day-20271119",
+      "date": "2027-11-19",
+      "timezone": "Pacific/Auckland",
+      "title": "威靈頓",
+      "city": "威靈頓",
+      "glyph": "film",
+      "glyphLabel": "威靈頓電影取景",
+      "summary": "Wētā 要先預約。維多利亞山是魔戒取景。順便確認明天的渡輪。"
+    },
+    {
+      "id": "day-20271120",
+      "date": "2027-11-20",
+      "timezone": "Pacific/Auckland",
+      "title": "渡輪到凱庫拉",
+      "city": "庫克海峽／凱庫拉",
+      "glyph": "ferry",
+      "glyphLabel": "庫克海峽渡輪",
+      "summary": "要當天到凱庫拉，預設早上 8:30 開船。2027 時刻表可能改。"
+    },
+    {
+      "id": "day-20271121",
+      "date": "2027-11-21",
+      "timezone": "Pacific/Auckland",
+      "title": "凱庫拉到基督城",
+      "city": "凱庫拉／基督城",
+      "glyph": "whale",
+      "glyphLabel": "凱庫拉觀鯨",
+      "summary": "觀鯨看天氣。下午沿東岸南下。"
+    },
+    {
+      "id": "day-20271122",
+      "date": "2027-11-22",
+      "timezone": "Pacific/Auckland",
+      "title": "前往蒂卡波",
+      "city": "基督城／蒂卡波",
+      "glyph": "stars",
+      "glyphLabel": "蒂卡波教堂與星空",
+      "summary": "預設直達蒂卡波。Mt Sunday 是可選岔路。晚上若天晴可看星。"
+    },
+    {
+      "id": "day-20271123",
+      "date": "2027-11-23",
+      "timezone": "Pacific/Auckland",
+      "title": "普卡基湖",
+      "city": "蒂卡波／普卡基湖",
+      "glyph": "peak",
+      "glyphLabel": "普卡基湖與雪山",
+      "summary": "湖岸公路可看佩蘭諾平原那個方向的山景。庫克山村仍看天氣，可去可不去。"
+    },
+    {
+      "id": "day-20271124",
+      "date": "2027-11-24",
+      "timezone": "Pacific/Auckland",
+      "title": "象岩與奧馬魯",
+      "city": "丹特隆／奧馬魯",
+      "glyph": "penguin",
+      "glyphLabel": "奧馬魯企鵝，途中可看象岩",
+      "summary": "順路停象岩，南端仍停在奧馬魯，不去但尼丁。"
+    },
+    {
+      "id": "day-20271125",
+      "date": "2027-11-25",
+      "timezone": "Pacific/Auckland",
+      "title": "回基督城",
+      "city": "基督城機場",
+      "glyph": "return",
+      "glyphLabel": "開車回基督城",
+      "summary": "還車後住機場一帶，方便明天清晨出門。"
+    },
+    {
+      "id": "day-20271126",
+      "date": "2027-11-26",
+      "timezone": "Pacific/Auckland",
+      "title": "回台北",
+      "city": "基督城",
+      "glyph": "home",
+      "glyphLabel": "回台北的飛機",
+      "summary": "目前方案是清晨轉機回台北，當天晚上到。推薦的直飛回程不同，見機票比較。"
+    }
+  ],
+  "places": [
+    {
+      "id": "place-tpe",
+      "name": "台北桃園機場 TPE",
+      "address": "台灣桃園國際機場",
+      "lng": 121.2342,
+      "lat": 25.0797,
+      "kind": "hub"
+    },
+    {
+      "id": "place-syd-airport",
+      "name": "雪梨機場 SYD",
+      "address": "Sydney Airport (SYD)",
+      "lng": 151.1753,
+      "lat": -33.9399,
+      "kind": "hub"
+    },
+    {
+      "id": "place-syd-hotel",
+      "name": "雪梨市中心／環形碼頭一帶",
+      "address": "Circular Quay／The Rocks 一帶（尚未訂房，不是特定旅館）",
+      "lng": 151.2084,
+      "lat": -33.8587,
+      "kind": "lodging"
+    },
+    {
+      "id": "place-opera",
+      "name": "雪梨歌劇院",
+      "address": "Sydney Opera House, Bennelong Point",
+      "lng": 151.2153,
+      "lat": -33.8568,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-stadium",
+      "name": "Stadium Australia",
+      "address": "Accor Stadium, Sydney Olympic Park",
+      "lng": 151.0634,
+      "lat": -33.8471,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-akl-airport",
+      "name": "奧克蘭機場 AKL",
+      "address": "Auckland Airport (AKL)",
+      "lng": 174.785,
+      "lat": -37.0082,
+      "kind": "hub"
+    },
+    {
+      "id": "place-akl-hotel",
+      "name": "奧克蘭市區",
+      "address": "奧克蘭市區（尚未訂房）",
+      "lng": 174.7633,
+      "lat": -36.8485,
+      "kind": "lodging"
+    },
+    {
+      "id": "place-hobbiton",
+      "name": "哈比村 Hobbiton",
+      "address": "Hobbiton Movie Set, Matamata",
+      "lng": 175.680909,
+      "lat": -37.8579455,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-waitomo",
+      "name": "懷托摩螢火蟲洞穴",
+      "address": "Waitomo Glowworm Caves",
+      "lng": 175.1117,
+      "lat": -38.2607,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-rotorua",
+      "name": "羅托魯瓦",
+      "address": "羅托魯瓦市區（尚未訂房）",
+      "lng": 176.2497,
+      "lat": -38.1368,
+      "kind": "lodging"
+    },
+    {
+      "id": "place-tepuia",
+      "name": "Te Puia",
+      "address": "Te Puia, Rotorua（或改 Whakarewarewa）",
+      "lng": 176.2542,
+      "lat": -38.1635,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-redwood",
+      "name": "羅托魯瓦紅木森林",
+      "address": "Whakarewarewa Forest",
+      "lng": 176.2705,
+      "lat": -38.1578,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-huka",
+      "name": "胡卡瀑布",
+      "address": "Huka Falls, Taupō",
+      "lng": 176.0894,
+      "lat": -38.6496,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-taupo",
+      "name": "陶波",
+      "address": "陶波市區（尚未訂房）",
+      "lng": 176.0702,
+      "lat": -38.6857,
+      "kind": "lodging"
+    },
+    {
+      "id": "place-taupo-lake",
+      "name": "陶波湖畔",
+      "address": "陶波湖畔",
+      "lng": 176.069,
+      "lat": -38.692,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-desert",
+      "name": "沙漠公路眺望 Ngauruhoe",
+      "address": "SH1 沙漠公路路旁（Rangipō 一帶，遠眺用，不是登山口）",
+      "lng": 175.741517,
+      "lat": -39.221103,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-mangawhero",
+      "name": "曼加威羅瀑布",
+      "address": "Mangawhero Falls, Ohakune Mountain Road",
+      "lng": 175.5026284,
+      "lat": -39.3197204,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-kaitoke",
+      "name": "Kaitoke 區域公園",
+      "address": "Kaitoke Regional Park（瑞文德爾取景一帶）",
+      "lng": 175.1934321,
+      "lat": -41.0563737,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-wellington",
+      "name": "威靈頓市區",
+      "address": "威靈頓市區（尚未訂房）",
+      "lng": 174.7762,
+      "lat": -41.2866,
+      "kind": "lodging"
+    },
+    {
+      "id": "place-tepapa",
+      "name": "Te Papa",
+      "address": "Te Papa Tongarewa, Wellington",
+      "lng": 174.7821,
+      "lat": -41.2905,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-weta",
+      "name": "Wētā Workshop",
+      "address": "Wētā Workshop, Park Road, Miramar",
+      "lng": 174.8224866,
+      "lat": -41.3081533,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-mtvic",
+      "name": "維多利亞山觀景台",
+      "address": "Mount Victoria Lookout, Wellington",
+      "lng": 174.7943249,
+      "lat": -41.2960371,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-ferry-wlg",
+      "name": "威靈頓渡輪站",
+      "address": "Interislander 威靈頓碼頭一帶（示意位置）",
+      "lng": 174.7895,
+      "lat": -41.2575,
+      "kind": "hub"
+    },
+    {
+      "id": "place-ferry-pic",
+      "name": "皮克頓渡輪站",
+      "address": "Picton ferry terminal",
+      "lng": 174.0058,
+      "lat": -41.2872,
+      "kind": "hub"
+    },
+    {
+      "id": "place-kaikoura",
+      "name": "凱庫拉",
+      "address": "凱庫拉市區（尚未訂房）",
+      "lng": 173.6814,
+      "lat": -42.4008,
+      "kind": "lodging"
+    },
+    {
+      "id": "place-chch",
+      "name": "基督城市區",
+      "address": "基督城市區（尚未訂房）",
+      "lng": 172.6362,
+      "lat": -43.5321,
+      "kind": "lodging"
+    },
+    {
+      "id": "place-mt-sunday",
+      "name": "伊多拉斯 Mt Sunday",
+      "address": "Mount Sunday, Hakatere Conservation Park",
+      "lng": 170.8928853,
+      "lat": -43.5478217,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-tekapo",
+      "name": "蒂卡波",
+      "address": "蒂卡波（尚未訂房）",
+      "lng": 170.4764,
+      "lat": -44.0044,
+      "kind": "lodging"
+    },
+    {
+      "id": "place-church",
+      "name": "好牧羊人教堂",
+      "address": "Church of the Good Shepherd, Lake Tekapo",
+      "lng": 170.4772,
+      "lat": -44.004,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-pukaki",
+      "name": "普卡基湖觀景",
+      "address": "Tekapo–Twizel Road 湖岸公路一帶",
+      "lng": 170.159532,
+      "lat": -44.175716,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-cook",
+      "name": "庫克山村",
+      "address": "Aoraki / Mount Cook Village",
+      "lng": 170.0974,
+      "lat": -43.734,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-elephant",
+      "name": "丹特隆象岩",
+      "address": "Elephant Rocks, Duntroon",
+      "lng": 170.6558271,
+      "lat": -44.894204,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-oamaru",
+      "name": "奧馬魯",
+      "address": "奧馬魯市區（尚未訂房）",
+      "lng": 170.9704,
+      "lat": -45.0975,
+      "kind": "lodging"
+    },
+    {
+      "id": "place-penguin",
+      "name": "奧馬魯企鵝灘",
+      "address": "海邊企鵝觀看點（時段待查）",
+      "lng": 170.9785,
+      "lat": -45.1055,
+      "kind": "attraction"
+    },
+    {
+      "id": "place-chc-airport",
+      "name": "基督城機場 CHC",
+      "address": "Christchurch Airport (CHC) 一帶",
+      "lng": 172.532,
+      "lat": -43.489,
+      "kind": "hub"
+    }
+  ],
+  "activities": [
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": 4024.8,
+        "currency": "USD",
+        "scope": "group",
+        "status": "quoted",
+        "note": "2026-12-06 草稿記載的 4 人經濟艙查價，尚未訂位。一人大約的比較在機票比較頁，那一頁不列全團總價。"
+      },
+      "transport": {
+        "mode": "flight",
+        "fromPlaceId": "place-tpe",
+        "toPlaceId": "place-syd-airport",
+        "icons": [
+          "flight"
+        ]
+      },
+      "film": null,
+      "notes": "建議班次，飛行約 9.5 小時，跨夜。這 40 分鐘只代表起飛時段。",
+      "id": "act-flight-tpe-syd",
+      "dayId": "day-20271111",
+      "date": "2027-11-11",
+      "start": "23:50",
+      "durationMin": 40,
+      "timezone": "Asia/Taipei",
+      "category": "transport",
+      "name": "華航直飛起飛",
+      "placeId": "place-tpe"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "草稿與 Trip.com 查到的直飛都約在 12:15 落地。入境與提行李是預留，不是時刻表。",
+      "id": "act-arrive-syd",
+      "dayId": "day-20271112",
+      "date": "2027-11-12",
+      "start": "12:15",
+      "durationMin": 70,
+      "timezone": "Australia/Sydney",
+      "category": "transport",
+      "name": "抵達雪梨機場",
+      "placeId": "place-syd-airport"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "train",
+        "fromPlaceId": "place-syd-airport",
+        "toPlaceId": "place-syd-hotel",
+        "icons": [
+          "train"
+        ]
+      },
+      "film": null,
+      "notes": "預設搭機場線。費用併入下方「雪梨大眾運輸」待確認，這裡不另計。",
+      "id": "act-syd-transfer",
+      "dayId": "day-20271112",
+      "date": "2027-11-12",
+      "start": "13:40",
+      "durationMin": 50,
+      "timezone": "Australia/Sydney",
+      "category": "transport",
+      "name": "前往市區"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "尚未訂房。若決賽散場優先，可改住奧林匹克公園，但歌劇院會比較遠。",
+      "id": "act-hotel-syd",
+      "dayId": "day-20271112",
+      "date": "2027-11-12",
+      "start": "14:45",
+      "durationMin": 60,
+      "timezone": "Australia/Sydney",
+      "category": "lodging",
+      "name": "入住雪梨（市中心／環形碼頭）",
+      "placeId": "place-syd-hotel"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "前庭、大台階與港邊步道可免費走。這是外觀與園區，不是進場看演出。",
+      "id": "act-opera-walk",
+      "dayId": "day-20271112",
+      "date": "2027-11-12",
+      "start": "16:15",
+      "durationMin": 90,
+      "timezone": "Australia/Sydney",
+      "category": "attraction",
+      "name": "歌劇院園區散步",
+      "placeId": "place-opera"
+    },
+    {
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "待決定。Concert Hall。不要改看 11/13 19:00，那會撞上決賽。120 分鐘是預留，不是節目單。票價未查。",
+      "id": "act-salome",
+      "dayId": "day-20271112",
+      "date": "2027-11-12",
+      "start": "19:00",
+      "durationMin": 120,
+      "timezone": "Australia/Sydney",
+      "category": "attraction",
+      "name": "SSO《Salome》",
+      "placeId": "place-opera"
+    },
+    {
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "待決定。請提前 15 分到 Lower Concourse Welcome Centre。官網自 2027-04-01 起，一小時導覽成人提前訂 52 澳幣、當日 57；建築導覽提前 65。費用頁把 52 澳幣列為待決定。",
+      "id": "act-tour",
+      "dayId": "day-20271113",
+      "date": "2027-11-13",
+      "start": "10:00",
+      "durationMin": 75,
+      "timezone": "Australia/Sydney",
+      "category": "attraction",
+      "name": "歌劇院一小時導覽",
+      "placeId": "place-opera"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "未訂位，金額未估。",
+      "id": "act-lunch-opera",
+      "dayId": "day-20271113",
+      "date": "2027-11-13",
+      "start": "12:00",
+      "durationMin": 60,
+      "timezone": "Australia/Sydney",
+      "category": "food",
+      "name": "歌劇院附近午餐",
+      "placeId": "place-opera"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "train",
+        "fromPlaceId": "place-opera",
+        "toPlaceId": "place-stadium",
+        "icons": [
+          "walk",
+          "train",
+          "walk"
+        ]
+      },
+      "film": null,
+      "notes": "建議 16:00–16:30 出發。Central 轉 T7 到 Olympic Park。自 Central 約 30 分鐘，決賽日要再多留時間。不要開車。",
+      "id": "act-train-stadium",
+      "dayId": "day-20271113",
+      "date": "2027-11-13",
+      "start": "16:15",
+      "durationMin": 50,
+      "timezone": "Australia/Sydney",
+      "category": "transport",
+      "name": "火車前往體育場"
+    },
+    {
+      "locked": true,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "20:00 開球。150 分鐘含預熱與頒獎的預留，散場可能更晚。已有 4 張票，金額與座位不記。",
+      "id": "act-final",
+      "dayId": "day-20271113",
+      "date": "2027-11-13",
+      "start": "20:00",
+      "durationMin": 150,
+      "timezone": "Australia/Sydney",
+      "category": "attraction",
+      "name": "橄欖球世界盃決賽",
+      "placeId": "place-stadium"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "train",
+        "fromPlaceId": "place-stadium",
+        "toPlaceId": "place-syd-hotel",
+        "icons": [
+          "walk",
+          "train"
+        ]
+      },
+      "film": null,
+      "notes": "列車會擠。機場宵禁 23:00–06:00，今晚不飛。",
+      "id": "act-back-hotel",
+      "dayId": "day-20271113",
+      "date": "2027-11-13",
+      "start": "23:00",
+      "durationMin": 60,
+      "timezone": "Australia/Sydney",
+      "category": "transport",
+      "name": "回雪梨住宿"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "決賽後可能晚睡，時間可再往後挪，但不要誤了 11:50 的飛機。",
+      "id": "act-syd-checkout",
+      "dayId": "day-20271114",
+      "date": "2027-11-14",
+      "start": "07:30",
+      "durationMin": 40,
+      "timezone": "Australia/Sydney",
+      "category": "lodging",
+      "name": "退房",
+      "placeId": "place-syd-hotel"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "train",
+        "fromPlaceId": "place-syd-hotel",
+        "toPlaceId": "place-syd-airport",
+        "icons": [
+          "train"
+        ]
+      },
+      "film": null,
+      "notes": "預設機場線，含緩衝。可改計程車。",
+      "id": "act-to-syd-airport",
+      "dayId": "day-20271114",
+      "date": "2027-11-14",
+      "start": "08:20",
+      "durationMin": 80,
+      "timezone": "Australia/Sydney",
+      "category": "transport",
+      "name": "前往雪梨機場"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": 3121.2,
+        "currency": "USD",
+        "scope": "group",
+        "status": "quoted",
+        "note": "2026-12-06 草稿記載的 4 人查價。一人約 780 美元，見機票比較。"
+      },
+      "transport": {
+        "mode": "flight",
+        "fromPlaceId": "place-syd-airport",
+        "toPlaceId": "place-akl-airport",
+        "icons": [
+          "flight"
+        ]
+      },
+      "film": null,
+      "notes": "11:50 雪梨時間到 17:00 紐西蘭時間。不要改早班。條塊畫到雪梨時間約 15:00。",
+      "id": "act-flight-syd-akl",
+      "dayId": "day-20271114",
+      "date": "2027-11-14",
+      "start": "11:50",
+      "durationMin": 190,
+      "timezone": "Australia/Sydney",
+      "category": "transport",
+      "name": "紐航 SYD → AKL"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "4 人與兩週行李，建議一輛空間夠的車。左側通行。租金另列，未查價。",
+      "id": "act-pickup-car",
+      "dayId": "day-20271114",
+      "date": "2027-11-14",
+      "start": "17:00",
+      "durationMin": 50,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "奧克蘭機場取車",
+      "placeId": "place-akl-airport"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-akl-airport",
+        "toPlaceId": "place-akl-hotel",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "若改住機場附近，可刪掉這段。40 分鐘是預留。",
+      "id": "act-akl-to-hotel",
+      "dayId": "day-20271114",
+      "date": "2027-11-14",
+      "start": "18:00",
+      "durationMin": 40,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "開往市區住宿"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "尚未訂房。取車後不必再開遠。",
+      "id": "act-hotel-akl",
+      "dayId": "day-20271114",
+      "date": "2027-11-14",
+      "start": "18:50",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "lodging",
+      "name": "入住奧克蘭",
+      "placeId": "place-akl-hotel"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-akl-hotel",
+        "toPlaceId": "place-hobbiton",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "行車時間是預留，不是查過的路況。含上路緩衝。",
+      "id": "act-to-hobbiton",
+      "dayId": "day-20271115",
+      "date": "2027-11-15",
+      "start": "08:00",
+      "durationMin": 150,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "開車前往哈比村"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": {
+        "href": "https://www.hobbitontours.com/experiences/hobbiton-movie-set-tour/",
+        "source": "Hobbiton Tours"
+      },
+      "notes": "必須預約。150 分鐘是預留，實際場次以官網為準。不記票價。",
+      "id": "act-hobbiton",
+      "dayId": "day-20271115",
+      "date": "2027-11-15",
+      "start": "10:45",
+      "durationMin": 150,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "哈比村 Hobbiton",
+      "placeId": "place-hobbiton"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-hobbiton",
+        "toPlaceId": "place-rotorua",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "預設不繞懷托摩。90 分鐘是預留。",
+      "id": "act-hobbiton-rotorua",
+      "dayId": "day-20271115",
+      "date": "2027-11-15",
+      "start": "13:30",
+      "durationMin": 90,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "開車前往羅托魯瓦"
+    },
+    {
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-hobbiton",
+        "toPlaceId": "place-waitomo",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "與直達羅托魯瓦二擇一。待決定。",
+      "id": "act-waitomo-drive",
+      "dayId": "day-20271115",
+      "date": "2027-11-15",
+      "start": "13:30",
+      "durationMin": 90,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "改道懷托摩",
+      "placeId": "place-waitomo"
+    },
+    {
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "待決定。須預約。這天若去，就不要同時保留直達羅托魯瓦。費用未查。2 小時是預留。",
+      "id": "act-waitomo",
+      "dayId": "day-20271115",
+      "date": "2027-11-15",
+      "start": "15:10",
+      "durationMin": 120,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "懷托摩螢火蟲洞穴",
+      "placeId": "place-waitomo"
+    },
+    {
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-waitomo",
+        "toPlaceId": "place-rotorua",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "只有改道時才走。140 分鐘是預留。",
+      "id": "act-waitomo-rotorua",
+      "dayId": "day-20271115",
+      "date": "2027-11-15",
+      "start": "17:20",
+      "durationMin": 140,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "懷托摩前往羅托魯瓦"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "尚未訂房。若改去懷托摩，入住會再晚。",
+      "id": "act-hotel-rotorua",
+      "dayId": "day-20271115",
+      "date": "2027-11-15",
+      "start": "15:20",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "lodging",
+      "name": "入住羅托魯瓦",
+      "placeId": "place-rotorua"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "未訂，金額未估。",
+      "id": "act-dinner-rotorua",
+      "dayId": "day-20271115",
+      "date": "2027-11-15",
+      "start": "18:30",
+      "durationMin": 90,
+      "timezone": "Pacific/Auckland",
+      "category": "food",
+      "name": "羅托魯瓦晚餐或溫泉",
+      "placeId": "place-rotorua"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "兩處擇一，建議早訂。費用未查。3 小時是預留。",
+      "id": "act-tepuia",
+      "dayId": "day-20271116",
+      "date": "2027-11-16",
+      "start": "09:00",
+      "durationMin": 180,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "Te Puia／Whakarewarewa",
+      "placeId": "place-tepuia"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "未訂，金額未估。",
+      "id": "act-lunch-rotorua",
+      "dayId": "day-20271116",
+      "date": "2027-11-16",
+      "start": "12:30",
+      "durationMin": 75,
+      "timezone": "Pacific/Auckland",
+      "category": "food",
+      "name": "羅托魯瓦午餐",
+      "placeId": "place-rotorua"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "步道可免費走。時間可縮。",
+      "id": "act-redwood",
+      "dayId": "day-20271116",
+      "date": "2027-11-16",
+      "start": "14:30",
+      "durationMin": 90,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "紅木森林步道",
+      "placeId": "place-redwood"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-rotorua",
+        "toPlaceId": "place-huka",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "羅托魯瓦到陶波草稿約 80 公里、約 1 小時。這段先到瀑布，預留 70 分。",
+      "id": "act-to-huka",
+      "dayId": "day-20271117",
+      "date": "2027-11-17",
+      "start": "09:00",
+      "durationMin": 70,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "開車前往胡卡瀑布"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "停留可再縮短。",
+      "id": "act-huka",
+      "dayId": "day-20271117",
+      "date": "2027-11-17",
+      "start": "10:30",
+      "durationMin": 50,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "胡卡瀑布",
+      "placeId": "place-huka"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-huka",
+        "toPlaceId": "place-taupo",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "距離很近，25 分鐘是預留。",
+      "id": "act-to-taupo",
+      "dayId": "day-20271117",
+      "date": "2027-11-17",
+      "start": "11:35",
+      "durationMin": 25,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "前往陶波市區"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "時間寬。天氣不穩就把山路留到明天的沙漠公路，不要今天硬闖。",
+      "id": "act-taupo-lake",
+      "dayId": "day-20271117",
+      "date": "2027-11-17",
+      "start": "12:20",
+      "durationMin": 120,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "陶波湖",
+      "placeId": "place-taupo-lake"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "尚未訂房。",
+      "id": "act-hotel-taupo",
+      "dayId": "day-20271117",
+      "date": "2027-11-17",
+      "start": "15:00",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "lodging",
+      "name": "入住陶波",
+      "placeId": "place-taupo"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "未訂，金額未估。",
+      "id": "act-dinner-taupo",
+      "dayId": "day-20271117",
+      "date": "2027-11-17",
+      "start": "18:00",
+      "durationMin": 75,
+      "timezone": "Pacific/Auckland",
+      "category": "food",
+      "name": "陶波晚餐",
+      "placeId": "place-taupo"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-taupo",
+        "toPlaceId": "place-desert",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "80 分鐘是預留。草稿說陶波到威靈頓約 380 公里、5–5.5 小時，不含長停留。",
+      "id": "act-to-desert",
+      "dayId": "day-20271118",
+      "date": "2027-11-18",
+      "start": "07:30",
+      "durationMin": 80,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "開車前往沙漠公路"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": {
+        "href": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/lord-of-the-rings-locations",
+        "source": "DOC"
+      },
+      "notes": "在沙漠公路路旁看外形即可，不安排登頂。30 分鐘是預留。",
+      "id": "act-ngauruhoe",
+      "dayId": "day-20271118",
+      "date": "2027-11-18",
+      "start": "09:00",
+      "durationMin": 30,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "遠眺 Ngauruhoe（末日火山外形）",
+      "placeId": "place-desert"
+    },
+    {
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-desert",
+        "toPlaceId": "place-mangawhero",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": {
+        "href": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/lord-of-the-rings-locations",
+        "source": "DOC"
+      },
+      "notes": "待決定。要離開 SH1 往奧哈庫內。看完再接回南下的路。100 分鐘是預留。",
+      "id": "act-mangawhero",
+      "dayId": "day-20271118",
+      "date": "2027-11-18",
+      "start": "10:00",
+      "durationMin": 100,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "曼加威羅瀑布",
+      "placeId": "place-mangawhero"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-desert",
+        "toPlaceId": "place-wellington",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "預設走 SH1。4 小時是預留，不含長停留。11 月山區仍可能封路。",
+      "id": "act-desert-wlg",
+      "dayId": "day-20271118",
+      "date": "2027-11-18",
+      "start": "09:40",
+      "durationMin": 240,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "續開威靈頓"
+    },
+    {
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": {
+        "href": "https://www.gw.govt.nz/parks/kaitoke-regional-park/",
+        "source": "Greater Wellington"
+      },
+      "notes": "待決定。預設不繞，地圖只標點、不把 SH2 畫進主線。若改走 SH2，入住會更晚。",
+      "id": "act-kaitoke",
+      "dayId": "day-20271118",
+      "date": "2027-11-18",
+      "start": "13:00",
+      "durationMin": 50,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "Kaitoke 瑞文德爾",
+      "placeId": "place-kaitoke"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "尚未訂房。港邊可留到明天。",
+      "id": "act-hotel-wlg",
+      "dayId": "day-20271118",
+      "date": "2027-11-18",
+      "start": "14:00",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "lodging",
+      "name": "入住威靈頓",
+      "placeId": "place-wellington"
+    },
+    {
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "開了一天，可刪。待決定。",
+      "id": "act-wlg-walk",
+      "dayId": "day-20271118",
+      "date": "2027-11-18",
+      "start": "16:00",
+      "durationMin": 90,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "港邊散步",
+      "placeId": "place-wellington"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "2027 是否收費未查，不估票價。",
+      "id": "act-tepapa",
+      "dayId": "day-20271119",
+      "date": "2027-11-19",
+      "start": "09:00",
+      "durationMin": 120,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "Te Papa",
+      "placeId": "place-tepapa"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "未訂，金額未估。",
+      "id": "act-lunch-wlg",
+      "dayId": "day-20271119",
+      "date": "2027-11-19",
+      "start": "11:20",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "food",
+      "name": "威靈頓午餐",
+      "placeId": "place-tepapa"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-tepapa",
+        "toPlaceId": "place-weta",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "米拉馬不算遠。30 分鐘是預留。",
+      "id": "act-to-weta",
+      "dayId": "day-20271119",
+      "date": "2027-11-19",
+      "start": "12:40",
+      "durationMin": 30,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "前往 Wētā"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": {
+        "href": "https://www.wetaworkshop.com/tours/wellington/experiences/tour",
+        "source": "Wētā Workshop"
+      },
+      "notes": "要提前預約。2 小時是預留，場次以官網為準。不記票價。",
+      "id": "act-weta",
+      "dayId": "day-20271119",
+      "date": "2027-11-19",
+      "start": "13:15",
+      "durationMin": 120,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "Wētā Workshop 導覽",
+      "placeId": "place-weta"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-weta",
+        "toPlaceId": "place-mtvic",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "25 分鐘是預留。",
+      "id": "act-to-mtvic",
+      "dayId": "day-20271119",
+      "date": "2027-11-19",
+      "start": "15:30",
+      "durationMin": 25,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "前往維多利亞山"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": {
+        "href": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/lord-of-the-rings-locations",
+        "source": "DOC"
+      },
+      "notes": "魔戒在此取過景。風大就縮短。",
+      "id": "act-mtvic",
+      "dayId": "day-20271119",
+      "date": "2027-11-19",
+      "start": "16:00",
+      "durationMin": 70,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "維多利亞山",
+      "placeId": "place-mtvic"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "確認明天船班，以及車是上船還是威靈頓還、皮克頓再取。",
+      "id": "act-ferry-check",
+      "dayId": "day-20271119",
+      "date": "2027-11-19",
+      "start": "17:45",
+      "durationMin": 40,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "確認渡輪與還車",
+      "placeId": "place-wellington"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-wellington",
+        "toPlaceId": "place-ferry-wlg",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "人與車約提前 60 分。07:00 是預留，請按住宿位置改。",
+      "id": "act-to-ferry",
+      "dayId": "day-20271120",
+      "date": "2027-11-20",
+      "start": "07:00",
+      "durationMin": 50,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "前往渡輪站"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "ferry",
+        "fromPlaceId": "place-ferry-wlg",
+        "toPlaceId": "place-ferry-pic",
+        "icons": [
+          "ferry"
+        ]
+      },
+      "film": null,
+      "notes": "草稿：Interislander 班次含 8:30、15:30，航行約 3.5 小時。週末易滿。費用未查。",
+      "id": "act-ferry",
+      "dayId": "day-20271120",
+      "date": "2027-11-20",
+      "start": "08:30",
+      "durationMin": 210,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "渡輪威靈頓 → 皮克頓"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-ferry-pic",
+        "toPlaceId": "place-kaikoura",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "草稿約 155 公里、約 2–2.5 小時。預留 2.5 小時。",
+      "id": "act-to-kaikoura",
+      "dayId": "day-20271120",
+      "date": "2027-11-20",
+      "start": "12:20",
+      "durationMin": 150,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "開車前往凱庫拉"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "尚未訂房。",
+      "id": "act-hotel-kaikoura",
+      "dayId": "day-20271120",
+      "date": "2027-11-20",
+      "start": "15:10",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "lodging",
+      "name": "入住凱庫拉",
+      "placeId": "place-kaikoura"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "未訂，金額未估。",
+      "id": "act-dinner-kaikoura",
+      "dayId": "day-20271120",
+      "date": "2027-11-20",
+      "start": "18:30",
+      "durationMin": 75,
+      "timezone": "Pacific/Auckland",
+      "category": "food",
+      "name": "凱庫拉晚餐",
+      "placeId": "place-kaikoura"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "看天氣，要提前訂。3 小時含報到預留。票價未查。",
+      "id": "act-whale",
+      "dayId": "day-20271121",
+      "date": "2027-11-21",
+      "start": "08:30",
+      "durationMin": 180,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "凱庫拉觀鯨",
+      "placeId": "place-kaikoura"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "未訂，金額未估。",
+      "id": "act-lunch-kaikoura",
+      "dayId": "day-20271121",
+      "date": "2027-11-21",
+      "start": "12:00",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "food",
+      "name": "凱庫拉午餐",
+      "placeId": "place-kaikoura"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-kaikoura",
+        "toPlaceId": "place-chch",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "草稿約 180 公里、約 2.5 小時。公開路線約 2 小時 40 分，這裡預留 2 小時 50 分。",
+      "id": "act-to-chch",
+      "dayId": "day-20271121",
+      "date": "2027-11-21",
+      "start": "13:20",
+      "durationMin": 170,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "開車前往基督城"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "尚未訂房。",
+      "id": "act-hotel-chch",
+      "dayId": "day-20271121",
+      "date": "2027-11-21",
+      "start": "16:30",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "lodging",
+      "name": "入住基督城",
+      "placeId": "place-chch"
+    },
+    {
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "可改晚出發。待決定。",
+      "id": "act-chch-walk",
+      "dayId": "day-20271122",
+      "date": "2027-11-22",
+      "start": "09:30",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "基督城市區散步",
+      "placeId": "place-chch"
+    },
+    {
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-chch",
+        "toPlaceId": "place-mt-sunday",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": {
+        "href": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/hakatere-conservation-park/things-to-do/tracks/mount-sunday-track/",
+        "source": "DOC"
+      },
+      "notes": "待決定。不在直達蒂卡波的預設路上。虛線只是岔路。3 小時是預留，不含一定走得完步道。",
+      "id": "act-mt-sunday",
+      "dayId": "day-20271122",
+      "date": "2027-11-22",
+      "start": "11:00",
+      "durationMin": 180,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "伊多拉斯 Mt Sunday",
+      "placeId": "place-mt-sunday"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-chch",
+        "toPlaceId": "place-tekapo",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "草稿約 230 公里、約 3 小時。公開路線約 3 小時 5 分，這裡預留 3 小時 10 分。預設不繞 Mt Sunday。",
+      "id": "act-to-tekapo",
+      "dayId": "day-20271122",
+      "date": "2027-11-22",
+      "start": "11:00",
+      "durationMin": 190,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "開車前往蒂卡波"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "尚未訂房。晚上偏冷。",
+      "id": "act-hotel-tekapo",
+      "dayId": "day-20271122",
+      "date": "2027-11-22",
+      "start": "14:30",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "lodging",
+      "name": "入住蒂卡波",
+      "placeId": "place-tekapo"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "暗夜空域，要天晴。未排付費觀星，不計費用。",
+      "id": "act-stars",
+      "dayId": "day-20271122",
+      "date": "2027-11-22",
+      "start": "21:00",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "看星",
+      "placeId": "place-tekapo"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "早上光線較好。",
+      "id": "act-church",
+      "dayId": "day-20271123",
+      "date": "2027-11-23",
+      "start": "08:00",
+      "durationMin": 90,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "好牧羊人教堂與湖邊",
+      "placeId": "place-church"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-tekapo",
+        "toPlaceId": "place-pukaki",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "沿湖岸公路。50 分鐘是預留。",
+      "id": "act-to-pukaki",
+      "dayId": "day-20271123",
+      "date": "2027-11-23",
+      "start": "10:00",
+      "durationMin": 50,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "開車前往普卡基湖"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": {
+        "href": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/lord-of-the-rings-locations",
+        "source": "DOC"
+      },
+      "notes": "在公路觀景處看湖與山。崔澤爾平原曾用來拍佩蘭諾那個方向的場景。不進私人地。",
+      "id": "act-pukaki",
+      "dayId": "day-20271123",
+      "date": "2027-11-23",
+      "start": "11:00",
+      "durationMin": 40,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "普卡基湖／崔澤爾（佩蘭諾視角）",
+      "placeId": "place-pukaki"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-pukaki",
+        "toPlaceId": "place-tekapo",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "預設下午留在湖區。若改去庫克山，就不要走這段回程。",
+      "id": "act-back-tekapo",
+      "dayId": "day-20271123",
+      "date": "2027-11-23",
+      "start": "12:00",
+      "durationMin": 50,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "返回蒂卡波"
+    },
+    {
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-pukaki",
+        "toPlaceId": "place-cook",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "待決定。草稿單程約 1.5 小時。山區天氣變得快。",
+      "id": "act-to-cook",
+      "dayId": "day-20271123",
+      "date": "2027-11-23",
+      "start": "11:40",
+      "durationMin": 90,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "續往庫克山"
+    },
+    {
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "待決定。2 小時是預留。",
+      "id": "act-cook",
+      "dayId": "day-20271123",
+      "date": "2027-11-23",
+      "start": "13:20",
+      "durationMin": 120,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "庫克山村",
+      "placeId": "place-cook"
+    },
+    {
+      "locked": false,
+      "optional": true,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-cook",
+        "toPlaceId": "place-tekapo",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "待決定。90 分鐘是預留。",
+      "id": "act-cook-back",
+      "dayId": "day-20271123",
+      "date": "2027-11-23",
+      "start": "15:30",
+      "durationMin": 90,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "庫克山返回蒂卡波"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "續住。未訂，金額未估。",
+      "id": "act-dinner-tekapo",
+      "dayId": "day-20271123",
+      "date": "2027-11-23",
+      "start": "18:30",
+      "durationMin": 75,
+      "timezone": "Pacific/Auckland",
+      "category": "food",
+      "name": "蒂卡波晚餐",
+      "placeId": "place-tekapo"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-tekapo",
+        "toPlaceId": "place-elephant",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "草稿直達奧馬魯約 3 小時。繞象岩的這段，公開路線約 2 小時 10 分，這裡預留 2 小時 20 分。",
+      "id": "act-to-elephant",
+      "dayId": "day-20271124",
+      "date": "2027-11-24",
+      "start": "09:30",
+      "durationMin": 140,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "開車前往象岩"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": {
+        "href": "https://waitakinz.com/explore/elephant-rocks",
+        "source": "Waitaki"
+      },
+      "notes": "納尼亞在此取過景。40 分鐘是預留。不記票價。",
+      "id": "act-elephant",
+      "dayId": "day-20271124",
+      "date": "2027-11-24",
+      "start": "12:05",
+      "durationMin": 40,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "丹特隆象岩",
+      "placeId": "place-elephant"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-elephant",
+        "toPlaceId": "place-oamaru",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "公開路線約 40 分，這裡預留 70 分。不去但尼丁。",
+      "id": "act-elephant-oamaru",
+      "dayId": "day-20271124",
+      "date": "2027-11-24",
+      "start": "13:00",
+      "durationMin": 70,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "開車前往奧馬魯"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "建築散步。",
+      "id": "act-oamaru-town",
+      "dayId": "day-20271124",
+      "date": "2027-11-24",
+      "start": "14:30",
+      "durationMin": 80,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "奧馬魯維多利亞城區",
+      "placeId": "place-oamaru"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "尚未訂房。",
+      "id": "act-hotel-oamaru",
+      "dayId": "day-20271124",
+      "date": "2027-11-24",
+      "start": "16:10",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "lodging",
+      "name": "入住奧馬魯",
+      "placeId": "place-oamaru"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": true,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "19:00 只是占位。當季時段與票價都還沒查。",
+      "id": "act-penguin",
+      "dayId": "day-20271124",
+      "date": "2027-11-24",
+      "start": "19:00",
+      "durationMin": 75,
+      "timezone": "Pacific/Auckland",
+      "category": "attraction",
+      "name": "企鵝（時段待查）",
+      "placeId": "place-penguin"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": {
+        "mode": "drive",
+        "fromPlaceId": "place-oamaru",
+        "toPlaceId": "place-chc-airport",
+        "icons": [
+          "drive"
+        ]
+      },
+      "film": null,
+      "notes": "草稿約 250 公里、約 3 小時。公開路線約 3 小時 30 分，這裡預留 3 小時 30 分。還車前加油。",
+      "id": "act-to-chc-airport",
+      "dayId": "day-20271125",
+      "date": "2027-11-25",
+      "start": "09:00",
+      "durationMin": 210,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "開車回基督城機場"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "手續預留。合約細節還沒訂。",
+      "id": "act-return-car",
+      "dayId": "day-20271125",
+      "date": "2027-11-25",
+      "start": "12:50",
+      "durationMin": 40,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "機場還車",
+      "placeId": "place-chc-airport"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "尚未訂房。為了明天 4:45 就要出門。",
+      "id": "act-hotel-chc-airport",
+      "dayId": "day-20271125",
+      "date": "2027-11-25",
+      "start": "14:00",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "lodging",
+      "name": "入住基督城機場一帶",
+      "placeId": "place-chc-airport"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "建議早睡。金額未估。",
+      "id": "act-dinner-chc",
+      "dayId": "day-20271125",
+      "date": "2027-11-25",
+      "start": "18:00",
+      "durationMin": 60,
+      "timezone": "Pacific/Auckland",
+      "category": "food",
+      "name": "提早晚餐",
+      "placeId": "place-chc-airport"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "國際線建議至少提前兩小時。若住在機場飯店，這段主要是報到，不是長途移動。目前方案對應 06:45 起飛。",
+      "id": "act-to-terminal",
+      "dayId": "day-20271126",
+      "date": "2027-11-26",
+      "start": "04:45",
+      "durationMin": 70,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "辦理登機",
+      "placeId": "place-chc-airport"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": {
+        "amount": 2028.8,
+        "currency": "USD",
+        "scope": "group",
+        "status": "quoted",
+        "note": "2026-12-06 草稿記載的 4 人查價。這是目前方案，不是機票比較裡的推薦直飛。"
+      },
+      "transport": {
+        "mode": "flight",
+        "fromPlaceId": "place-chc-airport",
+        "toPlaceId": "place-tpe",
+        "icons": [
+          "flight"
+        ]
+      },
+      "film": null,
+      "notes": "轉機，不是直飛。轉機城市未定，地圖只連接基督城與台北。80 分鐘是登機與起飛，不是整段飛行。預計當天 21:25 台北時間落地。",
+      "id": "act-flight-chc-tpe",
+      "dayId": "day-20271126",
+      "date": "2027-11-26",
+      "start": "06:45",
+      "durationMin": 80,
+      "timezone": "Pacific/Auckland",
+      "category": "transport",
+      "name": "紐航＋長榮起飛 CHC → TPE"
+    },
+    {
+      "locked": false,
+      "optional": false,
+      "timeTentative": false,
+      "cost": null,
+      "transport": null,
+      "film": null,
+      "notes": "目前方案的落地時間。紐西蘭這天已經過了午夜，所以單日軸上會放在時區備註，不畫進紐西蘭的白天。",
+      "id": "act-arrive-tpe",
+      "dayId": "day-20271126",
+      "date": "2027-11-26",
+      "start": "21:25",
+      "durationMin": 60,
+      "timezone": "Asia/Taipei",
+      "category": "transport",
+      "name": "抵達台北桃園",
+      "placeId": "place-tpe"
+    }
+  ],
+  "expenses": [
+    {
+      "optional": false,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-hotel-syd",
+      "name": "雪梨住宿（11/12、11/13）",
+      "category": "lodging",
+      "currency": "AUD",
+      "scope": "group",
+      "note": "決賽週房價變動大。沒有可核對的訂單，不估價。"
+    },
+    {
+      "optional": false,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-hotel-nz",
+      "name": "紐西蘭住宿（11/14–11/25）",
+      "category": "lodging",
+      "currency": "NZD",
+      "scope": "group",
+      "note": "含奧克蘭、羅托魯瓦、陶波、威靈頓、凱庫拉、基督城、蒂卡波、奧馬魯、基督城機場。未查價。"
+    },
+    {
+      "optional": false,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-car",
+      "name": "紐西蘭租車（一輛）",
+      "category": "transport",
+      "currency": "NZD",
+      "scope": "vehicle",
+      "note": "先問能不能隨渡輪過海。未查價。"
+    },
+    {
+      "optional": false,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-ferry",
+      "name": "庫克海峽渡輪（人與車）",
+      "category": "transport",
+      "currency": "NZD",
+      "scope": "group",
+      "note": "預設 11/20 早班。2027 票價未查。"
+    },
+    {
+      "optional": false,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-fuel",
+      "name": "燃油與停車",
+      "category": "transport",
+      "currency": "NZD",
+      "scope": "vehicle",
+      "note": "未估算油量或油價。"
+    },
+    {
+      "optional": false,
+      "amount": 58,
+      "status": "official",
+      "id": "exp-nzeta",
+      "name": "NZeTA 與 IVL",
+      "category": "admin",
+      "currency": "NZD",
+      "scope": "person",
+      "note": "草稿引公開費率：網路申請 23 紐幣，另 IVL 35。App 是 17＋35。出發前以 immigration.govt.nz 為準。"
+    },
+    {
+      "optional": false,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-eta",
+      "name": "澳洲 ETA",
+      "category": "admin",
+      "currency": "AUD",
+      "scope": "person",
+      "note": "草稿只說多以官方 App 申請，沒有金額。"
+    },
+    {
+      "optional": true,
+      "amount": 52,
+      "status": "official",
+      "id": "exp-tour",
+      "name": "歌劇院一小時導覽",
+      "category": "attraction",
+      "currency": "AUD",
+      "scope": "person",
+      "note": "草稿引歌劇院官網：2027-04-01 起成人提前訂 52 澳幣。整項待決定，不進預設總額。"
+    },
+    {
+      "optional": false,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-whale",
+      "name": "凱庫拉觀鯨",
+      "category": "attraction",
+      "currency": "NZD",
+      "scope": "person",
+      "note": "未查當季票價。"
+    },
+    {
+      "optional": true,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-waitomo",
+      "name": "懷托摩洞穴",
+      "category": "attraction",
+      "currency": "NZD",
+      "scope": "person",
+      "note": "這天改為可選。未查價。"
+    },
+    {
+      "optional": false,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-geothermal",
+      "name": "羅托魯瓦地熱園區",
+      "category": "attraction",
+      "currency": "NZD",
+      "scope": "person",
+      "note": "未查價。"
+    },
+    {
+      "optional": false,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-rwc",
+      "name": "橄欖球世界盃決賽",
+      "category": "attraction",
+      "currency": "AUD",
+      "scope": "group",
+      "note": "已有 4 張票。草稿未附金額與座位，不回填。"
+    },
+    {
+      "optional": true,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-salome",
+      "name": "SSO《Salome》",
+      "category": "attraction",
+      "currency": "AUD",
+      "scope": "person",
+      "note": "11/12 19:00 待決定。未查票價。"
+    },
+    {
+      "optional": false,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-penguin",
+      "name": "奧馬魯企鵝",
+      "category": "attraction",
+      "currency": "NZD",
+      "scope": "person",
+      "note": "時段與票價待查。"
+    },
+    {
+      "optional": false,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-food",
+      "name": "餐飲",
+      "category": "food",
+      "currency": "NZD",
+      "scope": "group",
+      "note": "全程餐費未估算。"
+    },
+    {
+      "optional": false,
+      "amount": null,
+      "status": "unconfirmed",
+      "id": "exp-opal",
+      "name": "雪梨大眾運輸",
+      "category": "transport",
+      "currency": "AUD",
+      "scope": "person",
+      "note": "含決賽日。未查 Opal 或活動票價。"
+    }
+  ],
+  "packingCategories": [
+    {
+      "id": "docs",
+      "name": "證件與票券",
+      "color": "#F6D27A"
+    },
+    {
+      "id": "drive",
+      "name": "駕駛文件",
+      "color": "#A8D3E6"
+    },
+    {
+      "id": "clothes",
+      "name": "衣物",
+      "color": "#F2A497"
+    },
+    {
+      "id": "road",
+      "name": "自駕與戶外",
+      "color": "#B9DAA5"
+    },
+    {
+      "id": "health",
+      "name": "電子與健康",
+      "color": "#DED2ED"
+    },
+    {
+      "id": "misc",
+      "name": "其他",
+      "color": "#F4C7AA"
+    }
+  ],
+  "packing": [
+    {
+      "id": "pack-passport",
+      "categoryId": "docs",
+      "name": "護照",
+      "qty": 4,
+      "note": "有效期要蓋過全程。不要把證件編號存進這個網站。"
+    },
+    {
+      "id": "pack-eta",
+      "categoryId": "docs",
+      "name": "澳洲 ETA、紐西蘭 NZeTA 完成紀錄",
+      "qty": 4,
+      "note": "用官方管道申請。NZeTA 另含 IVL。"
+    },
+    {
+      "id": "pack-tickets",
+      "categoryId": "docs",
+      "name": "機票與決賽電子票",
+      "qty": 4,
+      "note": "決賽已有 4 張。不要記座位。"
+    },
+    {
+      "id": "pack-hotel",
+      "categoryId": "docs",
+      "name": "住宿與租車訂單",
+      "qty": 1,
+      "note": "訂到以後再存進自己的信箱，不要貼進公開行程。"
+    },
+    {
+      "id": "pack-card",
+      "categoryId": "docs",
+      "name": "信用卡與少量澳幣、紐幣",
+      "qty": 4,
+      "note": "租車押金通常要信用卡。"
+    },
+    {
+      "id": "pack-tw-licence",
+      "categoryId": "drive",
+      "name": "台灣汽車駕照",
+      "qty": 2,
+      "note": "預設 2 位駕駛，請按實際人數改。開車時要帶在身上，而且在有效期內。"
+    },
+    {
+      "id": "pack-idp",
+      "categoryId": "drive",
+      "name": "國際駕照或 NZTA 認可英譯本",
+      "qty": 2,
+      "note": "須與原照一起帶。只有國際駕照、沒有原照，不能開。"
+    },
+    {
+      "id": "pack-rental",
+      "categoryId": "drive",
+      "name": "租車合約",
+      "qty": 1,
+      "note": "先問清車能不能隨渡輪過海。"
+    },
+    {
+      "id": "pack-jacket",
+      "categoryId": "clothes",
+      "name": "可分層外套",
+      "qty": 4,
+      "note": "蒂卡波和山區晚上偏冷。"
+    },
+    {
+      "id": "pack-wind",
+      "categoryId": "clothes",
+      "name": "防風外套",
+      "qty": 4,
+      "note": "威靈頓常有風。"
+    },
+    {
+      "id": "pack-layers",
+      "categoryId": "clothes",
+      "name": "薄長袖、短袖與長褲",
+      "qty": 4,
+      "note": "11 月是晚春，白天通常不必厚重冬衣。"
+    },
+    {
+      "id": "pack-shoes",
+      "categoryId": "clothes",
+      "name": "好走的鞋",
+      "qty": 4,
+      "note": "步道與港邊都會用到。"
+    },
+    {
+      "id": "pack-swim",
+      "categoryId": "clothes",
+      "name": "泳衣與拖鞋",
+      "qty": 4,
+      "note": "若要泡溫泉。"
+    },
+    {
+      "id": "pack-smart",
+      "categoryId": "clothes",
+      "name": "稍正式的上衣",
+      "qty": 4,
+      "note": "若晚上想穿得整齊一點。"
+    },
+    {
+      "id": "pack-sun",
+      "categoryId": "clothes",
+      "name": "帽子、太陽眼鏡、防曬",
+      "qty": 4,
+      "note": "湖區紫外線強。"
+    },
+    {
+      "id": "pack-warm",
+      "categoryId": "clothes",
+      "name": "保暖內層",
+      "qty": 4,
+      "note": "庫克山與夜晚。"
+    },
+    {
+      "id": "pack-mount",
+      "categoryId": "road",
+      "name": "手機架與車充",
+      "qty": 1,
+      "note": "導航用。"
+    },
+    {
+      "id": "pack-offline",
+      "categoryId": "road",
+      "name": "離線地圖",
+      "qty": 1,
+      "note": "南北島都先下載。"
+    },
+    {
+      "id": "pack-bottle",
+      "categoryId": "road",
+      "name": "水瓶",
+      "qty": 4,
+      "note": "長途車程。"
+    },
+    {
+      "id": "pack-torch",
+      "categoryId": "road",
+      "name": "小手電筒",
+      "qty": 2,
+      "note": "蒂卡波看星。"
+    },
+    {
+      "id": "pack-rain",
+      "categoryId": "road",
+      "name": "折傘或薄雨衣",
+      "qty": 4,
+      "note": "雪梨與威靈頓都可能下雨。"
+    },
+    {
+      "id": "pack-plug",
+      "categoryId": "road",
+      "name": "Type I 轉接頭",
+      "qty": 2,
+      "note": "澳紐插座與台灣不同。"
+    },
+    {
+      "id": "pack-phone",
+      "categoryId": "health",
+      "name": "手機與行動電源",
+      "qty": 4,
+      "note": ""
+    },
+    {
+      "id": "pack-esim",
+      "categoryId": "health",
+      "name": "上網方案",
+      "qty": 4,
+      "note": "eSIM 或漫遊都還沒選。"
+    },
+    {
+      "id": "pack-meds",
+      "categoryId": "health",
+      "name": "個人藥品與英文藥名",
+      "qty": 4,
+      "note": "處方內容不要寫進這個公開網站。"
+    },
+    {
+      "id": "pack-sea",
+      "categoryId": "health",
+      "name": "抗暈船藥",
+      "qty": 4,
+      "note": "庫克海峽可能有浪。"
+    },
+    {
+      "id": "pack-kit",
+      "categoryId": "health",
+      "name": "OK 繃與腸胃藥",
+      "qty": 1,
+      "note": "共用一小包即可。"
+    },
+    {
+      "id": "pack-neck",
+      "categoryId": "misc",
+      "name": "頸枕與眼罩",
+      "qty": 4,
+      "note": "長途飛行。"
+    },
+    {
+      "id": "pack-towel",
+      "categoryId": "misc",
+      "name": "快乾毛巾",
+      "qty": 4,
+      "note": "溫泉或看企鵝若會弄濕。"
+    },
+    {
+      "id": "pack-bag",
+      "categoryId": "misc",
+      "name": "洗衣袋",
+      "qty": 2,
+      "note": ""
+    },
+    {
+      "id": "pack-note",
+      "categoryId": "misc",
+      "name": "紙本行程備份",
+      "qty": 1,
+      "note": "只印時間與地點，不要印證件號碼。"
+    }
+  ],
+  "rates": {
+    "asOf": "2026-12-05",
+    "status": "quoted",
+    "source": "fawazahmed0/currency-api 公開中價，非銀行牌告。數字四捨五入到小數 6 位。",
+    "twdPer": {
+      "USD": 33.066692,
+      "AUD": 21.769037,
+      "NZD": 17.787295,
+      "TWD": 1
+    }
+  },
+  "assumptions": [
+    "4 位大人、1 輛車。車能不能隨渡輪過海，還沒問租車公司。",
+    "每日行程照「目前方案」：11/11 華航 23:50 直飛，約 11/12 12:15 到雪梨；11/14 紐航 11:50 到奧克蘭；11/26 06:45 紐航轉長榮離開基督城，約 21:25 到台北。",
+    "機票比較頁的推薦列是另一種買法，不會自動改這本日曆。推薦回程是 11/27 凌晨到台北。",
+    "四人機票查價寫在費用頁（2026-12-06 草稿）：華航 4,024.80 美元、紐航雪梨到奧克蘭 3,121.20 美元、回程 2,028.80 美元。一人大約的比較只放在機票比較頁。",
+    "11/13 20:00 決賽的時間鎖定。下午沒有排演出。票價與座位草稿沒寫，不估算、不回填。",
+    "11/12 19:00《Salome》待決定。11/13 19:00 那場不排。",
+    "歌劇院一小時導覽成人提前訂 52 澳幣，是草稿引述的 2027-04-01 起官網價格，整項待決定。",
+    "NZeTA 以網路 23＋IVL 35＝58 紐幣／人計入。澳洲 ETA 沒有金額。",
+    "住宿、租車、渡輪、觀鯨、餐飲、燃油、大部分門票都還沒查到價格，金額留空。",
+    "哈比村與 Wētā 必須預約。頁面上不放票價。",
+    "電影取景只連官網，不估門票。懷托摩、曼加威羅瀑布、Kaitoke、Mt Sunday、庫克山村是可選。",
+    "草稿沒寫的車程標成預留或估算，不是查過的路況。自駕線形來自公開 OSRM，不含即時路況。",
+    "匯率是 2026-12-05 的公開中價，可以改。先把各幣別換成新台幣再加總，最後四捨五入到整數。",
+    "渡輪預設 11/20 08:30。南島南端停在奧馬魯，不去但尼丁。",
+    "雪梨住宿預設市中心／環形碼頭一帶，不是某一家旅館。",
+    "回程轉機點未定。雪梨機場宵禁 23:00–06:00，決賽夜不排航班。",
+    "NZTA Factsheet 56（草稿引 2026-10 版）：2026-11-01 起，有效海外駕照可在紐西蘭開 12 個月。台灣駕照要附英譯或國際駕照，而且要帶原照。"
+  ],
+  "openQuestions": [
+    "11/12 要不要看《Salome》。不要訂 11/13 19:00。",
+    "雪梨住市中心，還是住奧林匹克公園。現在預設市中心。",
+    "租車要隨船過海，還是威靈頓還車、皮克頓再取。",
+    "11/15 要不要改去懷托摩。現在預設哈比村後直達羅托魯瓦。",
+    "11/18 要不要繞瀑布或 Kaitoke。11/22 要不要去 Mt Sunday。11/23 天氣好要不要進庫克山村。",
+    "南島要不要加但尼丁。現在到奧馬魯為止。",
+    "回程要維持目前的轉機票，還是改成機票比較裡的華航直飛。"
+  ],
+  "checklist": [
+    {
+      "id": "chk-rwc",
+      "text": "橄欖球世界盃決賽 4 張票",
+      "done": true,
+      "meta": "已購"
+    },
+    {
+      "id": "chk-hotel-syd",
+      "text": "雪梨 11/12、11/13 兩晚住宿",
+      "done": false,
+      "meta": "決賽週最搶"
+    },
+    {
+      "id": "chk-flights",
+      "text": "機票",
+      "done": false,
+      "meta": "尚未訂。一人價格見機票比較"
+    },
+    {
+      "id": "chk-car",
+      "text": "紐西蘭租車",
+      "done": false,
+      "meta": "先問能否隨船"
+    },
+    {
+      "id": "chk-ferry",
+      "text": "渡輪",
+      "done": false,
+      "meta": "週六班次易滿"
+    },
+    {
+      "id": "chk-visa",
+      "text": "澳洲 ETA 與紐西蘭 NZeTA",
+      "done": false,
+      "meta": "出發前用官方管道"
+    },
+    {
+      "id": "chk-licence",
+      "text": "國際駕照或駕照英譯本",
+      "done": false,
+      "meta": "駕駛都要，並帶原照"
+    },
+    {
+      "id": "chk-hobbiton",
+      "text": "哈比村 Hobbiton",
+      "done": false,
+      "meta": "11/15，要提早訂"
+    },
+    {
+      "id": "chk-weta",
+      "text": "威靈頓 Wētā Workshop",
+      "done": false,
+      "meta": "11/19，要提早訂"
+    }
+  ],
+  "links": [
+    {
+      "title": "男子橄欖球世界盃 2027 決賽",
+      "href": "https://www.rugbyworldcup.com/2027/en/match/ce721340-d1b9-4a98-aafc-1415614b35ef"
+    },
+    {
+      "title": "前往雪梨奧林匹克公園",
+      "href": "https://transportnsw.info/travel-info/using-public-transport/getting-to-major-event-venues/getting-to-sydney-olympic-park"
+    },
+    {
+      "title": "SSO《Salome》",
+      "href": "https://www.sydneyoperahouse.com/sydney-symphony-orchestra/2027-season/simone-young-conducts-salome"
+    },
+    {
+      "title": "雪梨歌劇院導覽",
+      "href": "https://www.sydneyoperahouse.com/tours/sydney-opera-house-tour"
+    },
+    {
+      "title": "NZTA 訪客開車",
+      "href": "https://nzta.govt.nz/assets/resources/factsheets/56/docs/56-new-residents.pdf"
+    },
+    {
+      "title": "Interislander 時刻表",
+      "href": "https://www.interislander.co.nz/plan/ferry-timetable"
+    },
+    {
+      "title": "申請 NZeTA",
+      "href": "https://www.immigration.govt.nz"
+    },
+    {
+      "title": "哈比村",
+      "href": "https://www.hobbitontours.com/experiences/hobbiton-movie-set-tour/"
+    },
+    {
+      "title": "Wētā Workshop",
+      "href": "https://www.wetaworkshop.com/tours/wellington/experiences/tour"
+    },
+    {
+      "title": "DOC 魔戒取景",
+      "href": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/lord-of-the-rings-locations"
+    },
+    {
+      "title": "Kaitoke 區域公園",
+      "href": "https://www.gw.govt.nz/parks/kaitoke-regional-park/"
+    },
+    {
+      "title": "Mt Sunday 步道",
+      "href": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/hakatere-conservation-park/things-to-do/tracks/mount-sunday-track/"
+    },
+    {
+      "title": "象岩",
+      "href": "https://waitakinz.com/explore/elephant-rocks"
+    }
+  ]
+}
