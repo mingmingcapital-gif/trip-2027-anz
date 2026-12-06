@@ -5,6 +5,8 @@ import { Planner } from './components/Planner.jsx';
 import { Flights } from './components/Flights.jsx';
 import { Costs } from './components/Costs.jsx';
 import { Packing } from './components/Packing.jsx';
+import { SydneyStay } from './components/SydneyStay.jsx';
+import { FareTable } from './components/FareTable.jsx';
 import { ActivityDialog } from './components/ActivityDialog.jsx';
 import { collectLines, summarize, formatTwd } from './lib/money.js';
 import { buildIcs } from './lib/ics.js';
@@ -13,6 +15,8 @@ import { assertImportSafe } from './lib/privacy.js';
 const PAGES = [
   ['plan', '行程', '行程規劃'],
   ['flights', '機票', '機票比較'],
+  ['sydney-stay', '住宿', '澳洲住宿'],
+  ['fare-table', '票價', '票價比較表'],
   ['costs', '費用', '費用總覽'],
   ['packing', '用品', '攜帶用品'],
 ];
@@ -20,6 +24,8 @@ const PAGES = [
 function pageFromHash() {
   const hash = location.hash.replace('#', '');
   if (hash.startsWith('/flights')) return 'flights';
+  if (hash.startsWith('/sydney-stay')) return 'sydney-stay';
+  if (hash.startsWith('/fare-table')) return 'fare-table';
   if (hash.startsWith('/costs')) return 'costs';
   if (hash.startsWith('/packing')) return 'packing';
   return 'plan';
@@ -104,6 +110,8 @@ function Shell() {
       <main>
         {page === 'plan' ? <Planner onEdit={(activity) => setEditing(activity)} onCreate={createFor} /> : null}
         {page === 'flights' ? <Flights /> : null}
+        {page === 'sydney-stay' ? <SydneyStay /> : null}
+        {page === 'fare-table' ? <FareTable /> : null}
         {page === 'costs' ? <Costs /> : null}
         {page === 'packing' ? <Packing /> : null}
       </main>

@@ -9,6 +9,7 @@ export function Flights() {
       <header className="page-intro">
         <h2>機票比較</h2>
         <p>只比較一個人的價格。查詢日 {flights.asOf}。訂位時請再核對。</p>
+        <p><a href="#/fare-table">看票價比較表</a></p>
       </header>
       <div className="callout">{flights.note}</div>
       <div className="callout soft">{annotateDates(flights.commonLeg.detail)}</div>
