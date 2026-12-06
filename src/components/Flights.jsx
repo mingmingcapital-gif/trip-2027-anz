@@ -12,42 +12,6 @@ export function Flights() {
       <div className="callout">{flights.note}</div>
       <div className="callout soft">{flights.commonLeg.detail}</div>
       <div className="callout soft">{flights.itineraryNote}</div>
-      <div className="table-scroll">
-        <table className="flight-table">
-          <thead>
-            <tr>
-              <th>方案名稱</th>
-              <th>去程航班與時間</th>
-              <th>回程航班與時間</th>
-              <th>轉機資訊</th>
-              <th>一人總價（USD）</th>
-              <th>優缺點</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((row) => (
-              <tr key={row.id} className={row.recommended ? 'is-recommended' : ''} data-testid={`flight-${row.id}`}>
-                <th scope="row">
-                  {row.recommended ? <span className="badge recommend">推薦</span> : null}
-                  {row.current ? <span className="badge">目前行程</span> : null}
-                  <span>{row.name}</span>
-                </th>
-                <td>{row.outbound}</td>
-                <td>{row.return}</td>
-                <td>{row.stops}</td>
-                <td className="price-cell">
-                  <strong>{perPersonLabel(row)}</strong>
-                  {row.savingsPerPersonUsd ? <small>{perPersonSavingsLabel(row)}</small> : null}
-                </td>
-                <td>
-                  <p><span className="mini good">優</span>{row.pros}</p>
-                  <p><span className="mini bad">缺</span>{row.cons}</p>
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
       <div className="flight-cards">
         {rows.map((row) => (
           <article key={row.id} className={row.recommended ? 'flight-card is-recommended' : 'flight-card'}>

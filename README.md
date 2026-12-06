@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-瀏覽器開 [http://localhost:5173](http://localhost:5173)。正式建置的網址前綴是 `/trip-2027-anz/`。
+瀏覽器開 [http://localhost:5173](http://localhost:5173)。整個站都是手機比例：桌面上也是置中的約 430px 直欄。正式建置的網址前綴是 `/trip-2027-anz/`。
 
 ```bash
 npm test

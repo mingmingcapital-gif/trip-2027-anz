@@ -67,18 +67,16 @@ export function Costs() {
             <input type="checkbox" checked={includeOptional} onChange={(event) => setIncludeOptional(event.target.checked)} />
             把待決定項目算進總額
           </label>
-          <table className="plain">
-            <thead><tr><th>項目</th><th>算法</th><th>狀態</th></tr></thead>
-            <tbody>
-              {lines.map((line) => (
-                <tr key={line.id}>
-                  <td>{line.name}<small>{line.note}</small></td>
-                  <td>{SCOPE_LABEL[line.scope]} {formatAmount(line.amount, line.currency)}{line.scope === 'person' ? ` × ${travelers}` : ''} = {formatAmount(line.amount * lineMultiplier(line.scope, travelers), line.currency)}</td>
-                  <td>{STATUS_LABEL[line.status] || line.status}{line.optional ? ' · 待決定' : ''}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <ul className="cost-lines">
+            {lines.map((line) => (
+              <li key={line.id}>
+                <strong>{line.name}</strong>
+                <span>{SCOPE_LABEL[line.scope]} {formatAmount(line.amount, line.currency)}{line.scope === 'person' ? ` × ${travelers}` : ''} = {formatAmount(line.amount * lineMultiplier(line.scope, travelers), line.currency)}</span>
+                <em>{STATUS_LABEL[line.status] || line.status}{line.optional ? ' · 待決定' : ''}</em>
+                {line.note ? <small>{line.note}</small> : null}
+              </li>
+            ))}
+          </ul>
           <h3>尚未入帳</h3>
           <ul className="open-list">
             {open.map((item) => (

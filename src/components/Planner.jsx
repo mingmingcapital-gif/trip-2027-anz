@@ -142,12 +142,12 @@ export function Planner({ onEdit, onCreate }) {
   const [armedDelete, setArmedDelete] = useState(false);
   const day = seed.days.find((item) => item.id === dayId) || seed.days[0];
   const clock = useNow(day.timezone);
-  const days = seed.days.slice(week * 7, week * 7 + 7);
+  const days = seed.days.slice(week * 3, week * 3 + 3);
   const previewActivity = model.activities.find((item) => item.id === preview?.id) || null;
 
   function chooseDay(next) {
     setDayId(next.id);
-    setWeek(Math.floor(seed.days.findIndex((item) => item.id === next.id) / 7));
+    setWeek(Math.floor(seed.days.findIndex((item) => item.id === next.id) / 3));
   }
 
   return (
@@ -280,11 +280,11 @@ function WeekView({ days, allDays, activities, warnings, selected, clock, week, 
     <div data-testid="week-view">
       <div className="week-nav">
         <button type="button" disabled={week === 0} onClick={() => setWeek(week - 1)}>上一段</button>
-        <span>桌面單擊預覽、雙擊編輯。按住 3 秒才可拖移，底部把手改時長。</span>
-        <button type="button" disabled={(week + 1) * 7 >= allDays.length} onClick={() => setWeek(week + 1)}>下一段</button>
+        <span>點一下預覽，點兩下編輯。按住 3 秒可拖。</span>
+        <button type="button" disabled={(week + 1) * 3 >= allDays.length} onClick={() => setWeek(week + 1)}>下一段</button>
       </div>
       <div className="week-scroll">
-        <div className="week-grid" style={{ gridTemplateColumns: `64px repeat(${days.length}, minmax(108px, 1fr))` }}>
+        <div className="week-grid" style={{ gridTemplateColumns: `44px repeat(${days.length}, minmax(0, 1fr))` }}>
           <div className="week-corner" />
           {days.map((day) => (
             <button key={day.id} type="button" className={day.id === selected.id ? 'day-tab is-on' : 'day-tab'} onClick={() => onPick(day)}>

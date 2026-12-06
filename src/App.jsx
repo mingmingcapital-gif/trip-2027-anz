@@ -11,10 +11,10 @@ import { buildIcs } from './lib/ics.js';
 import { assertImportSafe } from './lib/privacy.js';
 
 const PAGES = [
-  ['plan', '行程規劃'],
-  ['flights', '機票比較'],
-  ['costs', '費用總覽'],
-  ['packing', '攜帶用品'],
+  ['plan', '行程', '行程規劃'],
+  ['flights', '機票', '機票比較'],
+  ['costs', '費用', '費用總覽'],
+  ['packing', '用品', '攜帶用品'],
 ];
 
 function pageFromHash() {
@@ -80,7 +80,8 @@ function Shell() {
   }
 
   return (
-    <>
+    <div className="phone">
+      <div className="phone-scroll">
       <header className="site-head">
         <BrandMark />
         <div className="titles">
@@ -93,11 +94,6 @@ function Shell() {
           <span>{draft.ui.costVisible ? formatTwd(summary.rounded) : '新台幣 ••••'}</span>
         </button>
       </header>
-      <nav className="nav">
-        {PAGES.map(([id, label]) => (
-          <a key={id} href={`#/${id}`} className={page === id ? 'is-on' : ''} aria-current={page === id ? 'page' : undefined}>{label}</a>
-        ))}
-      </nav>
       {stale ? (
         <div className="banner">
           資料檔已更新，這個瀏覽器還留著舊草稿。
@@ -111,6 +107,7 @@ function Shell() {
         {page === 'costs' ? <Costs /> : null}
         {page === 'packing' ? <Packing /> : null}
       </main>
+      </div>
       <div className="dock">
         {open ? (
           <div className="dock-menu">
@@ -126,6 +123,11 @@ function Shell() {
           <span className="burger" aria-hidden="true"><i /></span>
         </button>
       </div>
+      <nav className="tabbar">
+        {PAGES.map(([id, short, label]) => (
+          <a key={id} href={`#/${id}`} className={page === id ? 'is-on' : ''} aria-current={page === id ? 'page' : undefined} title={label}>{short}</a>
+        ))}
+      </nav>
       <input ref={fileRef} type="file" accept="application/json" hidden onChange={async (event) => {
         const file = event.target.files?.[0];
         event.target.value = '';
@@ -148,7 +150,7 @@ function Shell() {
       ) : null}
       {toast ? <p className="toast" role="status">{toast}</p> : null}
       <span className="sr-only">{placeCount}</span>
-    </>
+    </div>
   );
 }
 
