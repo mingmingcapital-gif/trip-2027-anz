@@ -2,8 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import L from 'leaflet';
 import routes from '../data/routes.json';
 import { lineForSegment, mapsUrl } from '../lib/geo.js';
-import { MODE_COLOR, MODE_LABEL, CATEGORY_COLOR } from '../lib/labels.js';
-import { formatDuration } from '../lib/time.js';
+import { MODE_COLOR, MODE_LABEL, CATEGORY_COLOR, dayColor, dayInk } from '../lib/labels.js';
+import { formatDuration, monthDayLabel } from '../lib/time.js';
 import { formatAmount } from '../lib/money.js';
 
 function markerColor(kinds) {
@@ -16,8 +16,9 @@ function collectPlaces(activities) {
   const map = new Map();
   const add = (point, activity, kind) => {
     if (!point?.placeId || point.lat == null) return;
-    const current = map.get(point.placeId) || { ...point, kinds: new Set(), activities: [] };
+    const current = map.get(point.placeId) || { ...point, kinds: new Set(), activities: [], dates: new Set() };
     current.kinds.add(kind);
+    current.dates.add(activity.date);
     current.activities.push(activity);
     map.set(point.placeId, current);
   };
@@ -29,7 +30,7 @@ function collectPlaces(activities) {
   return [...map.values()];
 }
 
-export function MapPanel({ activities, segments, day, scope, onScope, highlightKeys, onPreview, onEditSegment }) {
+export function MapPanel({ activities, segments, days = [], day, scope, onScope, highlightKeys, onPreview, onEditSegment, onSelectDay }) {
   const holder = useRef(null);
   const mapRef = useRef(null);
   const groupRef = useRef(null);
@@ -38,6 +39,7 @@ export function MapPanel({ activities, segments, day, scope, onScope, highlightK
   previewRef.current = onPreview;
   const [legsOpen, setLegsOpen] = useState(true);
   const [frame, setFrame] = useState('anz');
+  const [focusDate, setFocusDate] = useState(null);
   const visible = segments.filter((segment) => {
     if (scope === 'day') return segment.date === day.date;
     return !(segment.kind === 'connector' && (segment.distanceKm || 0) < 8);
@@ -68,35 +70,43 @@ export function MapPanel({ activities, segments, day, scope, onScope, highlightK
     group.clearLayers();
     const bounds = [];
     const ground = [];
+    const focused = [];
     for (const segment of visible) {
       const line = lineForSegment(segment, routes);
       if (line.coords.length < 2) continue;
       const latlngs = line.coords.map(([lng, lat]) => [lat, lng]);
-      const style = MODE_COLOR[segment.mode] || '#5E8A45';
+      const byDay = scope === 'trip';
+      const style = byDay ? dayColor(segment.date) : (MODE_COLOR[segment.mode] || '#5E8A45');
+      const dim = byDay && focusDate && segment.date !== focusDate;
       const path = L.polyline(latlngs, {
-        color: highlightKeys.includes(segment.key) ? '#A33C32' : style,
-        weight: highlightKeys.includes(segment.key) ? 6 : 4,
-        opacity: segment.optional ? 0.55 : 0.9,
+        color: !byDay && highlightKeys.includes(segment.key) ? '#A33C32' : style,
+        weight: (byDay && focusDate === segment.date) || highlightKeys.includes(segment.key) ? 6 : 4,
+        opacity: dim ? 0.15 : (segment.optional ? 0.55 : 0.92),
         dashArray: segment.optional || segment.mode === 'flight' ? '7 8' : (segment.mode === 'walk' ? '2 7' : null),
       }).addTo(group);
-      path.bindPopup(`${segment.name}<br>${MODE_LABEL[segment.mode] || ''} · ${formatDuration(segment.durationMin)}`);
+      path.bindPopup(`${monthDayLabel(segment.date)} ${segment.name}<br>${MODE_LABEL[segment.mode] || ''} · ${formatDuration(segment.durationMin)}`);
       latlngs.forEach((point) => bounds.push(point));
       if (segment.mode !== 'flight') ground.push(...latlngs);
+      if (byDay && focusDate === segment.date) focused.push(...latlngs);
     }
-    for (const place of collectPlaces(scope === 'day' ? activities.filter((item) => item.date === day.date) : activities)) {
-      const color = markerColor(place.kinds);
-      const icon = L.divIcon({
-        className: 'pin',
-        html: `<span class="pin-dot" style="--c:${color}"></span>`,
-        iconSize: [26, 26],
-        iconAnchor: [13, 13],
-      });
-      const marker = L.marker([place.lat, place.lng], { icon }).addTo(group);
+    const placeList = collectPlaces(scope === 'day' ? activities.filter((item) => item.date === day.date) : activities);
+    for (const place of placeList) {
+      const dates = scope === 'trip' ? [...place.dates].sort() : [day.date];
+      dates.forEach((date, index) => {
+        if (scope === 'trip' && focusDate && date !== focusDate) return;
+        const color = scope === 'trip' ? dayColor(date) : markerColor(place.kinds);
+        const icon = L.divIcon({
+          className: 'pin',
+          html: `<span class="pin-dot" style="--c:${color}"></span>`,
+          iconSize: [26, 26],
+          iconAnchor: [13 - index * 7, 13],
+        });
+        const marker = L.marker([place.lat, place.lng], { icon, zIndexOffset: index }).addTo(group);
       const root = document.createElement('div');
       const title = document.createElement('strong');
       title.textContent = place.name;
       root.append(title);
-      for (const activity of place.activities.slice(0, 6)) {
+      for (const activity of place.activities.filter((item) => item.date === date).slice(0, 6)) {
         const row = document.createElement('button');
         row.type = 'button';
         row.textContent = `${activity.start} ${activity.name}`;
@@ -104,13 +114,17 @@ export function MapPanel({ activities, segments, day, scope, onScope, highlightK
         root.append(row);
       }
       marker.bindPopup(root);
-      const point = [place.lat, place.lng];
-      bounds.push(point);
-      if (place.lat < -10) ground.push(point);
+        const point = [place.lat, place.lng];
+        bounds.push(point);
+        if (place.lat < -10) ground.push(point);
+        if (scope === 'trip' && focusDate === date) focused.push(point);
+      });
     }
-    const fitThese = frame === 'all' ? bounds : (ground.length ? ground : bounds);
+    const fitThese = scope === 'trip' && focusDate && focused.length
+      ? focused
+      : (frame === 'all' ? bounds : (ground.length ? ground : bounds));
     if (fitThese.length) map.fitBounds(fitThese, { padding: [24, 24], maxZoom: 11 });
-  }, [activities, segments, day, scope, highlightKeys, frame]);
+  }, [activities, segments, day, scope, highlightKeys, frame, focusDate]);
 
   function fit(kind) {
     setFrame(kind);
@@ -146,7 +160,7 @@ export function MapPanel({ activities, segments, day, scope, onScope, highlightK
 
   return (
     <section className="map-card" data-testid={scope === 'day' ? 'day-map' : 'trip-map'}>
-      <header className="map-head">
+      <header className="map-head" style={scope === 'day' ? { background: dayColor(day.date), color: dayInk(day.date) } : undefined}>
         <div>
           <h2>{scope === 'day' ? `${day.title} · 每日地圖` : '全程大地圖'}</h2>
           <p>{scope === 'day' ? day.summary : '雪梨、奧克蘭、北島、渡輪、南島東岸到基督城。'}</p>
@@ -169,11 +183,34 @@ export function MapPanel({ activities, segments, day, scope, onScope, highlightK
           </>
         )}
       </div>
-      <div className="legend-row">
-        {Object.entries(MODE_LABEL).map(([mode, label]) => (
-          <span key={mode}><i style={{ background: MODE_COLOR[mode] }} />{label}</span>
-        ))}
-      </div>
+      {scope === 'trip' ? (
+        <div className="day-legend" data-testid="day-legend">
+          {days.map((item) => (
+            <button
+              key={item.date}
+              type="button"
+              className={focusDate === item.date ? 'is-on' : ''}
+              style={{ '--day': dayColor(item.date) }}
+              aria-pressed={focusDate === item.date}
+              onClick={() => {
+                const next = focusDate === item.date ? null : item.date;
+                setFocusDate(next);
+                setFrame(next ? 'focus' : 'anz');
+                if (next) onSelectDay?.(item);
+              }}
+            >
+              <i />
+              {monthDayLabel(item.date)}
+            </button>
+          ))}
+        </div>
+      ) : (
+        <div className="legend-row">
+          {Object.entries(MODE_LABEL).map(([mode, label]) => (
+            <span key={mode}><i style={{ background: MODE_COLOR[mode] }} />{label}</span>
+          ))}
+        </div>
+      )}
       <div className="map-canvas" ref={holder} data-testid="map" />
       <section className="leg-panel">
         <button type="button" className="leg-toggle" aria-expanded={legsOpen} onClick={() => setLegsOpen((open) => !open)}>

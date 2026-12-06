@@ -4,7 +4,7 @@ import { MapPanel, SegmentEditor } from './MapPanel.jsx';
 import { DayGlyph } from './Illustrations.jsx';
 import { activityInterval } from '../lib/schedule.js';
 import { formatDuration, monthDayLabel, weekdayLabel, zonedParts, nowClock } from '../lib/time.js';
-import { CATEGORY_LABEL, MODE_LABEL, ZONE_LABEL } from '../lib/labels.js';
+import { CATEGORY_LABEL, MODE_LABEL, ZONE_LABEL, dayColor, dayInk } from '../lib/labels.js';
 import { formatAmount } from '../lib/money.js';
 
 const START = 4 * 60;
@@ -161,9 +161,11 @@ export function Planner({ onEdit, onCreate }) {
         highlightKeys={highlightKeys}
         onPreview={(activity) => { setPreview(activity); chooseDay(seed.days.find((item) => item.id === activity.dayId) || day); }}
         onEditSegment={setSegment}
+        days={seed.days}
+        onSelectDay={chooseDay}
       />
       <section className="cal-card">
-        <header className="cal-head">
+        <header className="cal-head" style={{ background: dayColor(day.date), color: dayInk(day.date) }}>
           <div key={day.id} className="date-switch">
             <button type="button" onClick={() => chooseDay(seed.days[Math.max(0, seed.days.indexOf(day) - 1)])} aria-label="前一天">‹</button>
             <div>
@@ -287,7 +289,7 @@ function WeekView({ days, allDays, activities, warnings, selected, clock, week, 
         <div className="week-grid" style={{ gridTemplateColumns: `44px repeat(${days.length}, minmax(0, 1fr))` }}>
           <div className="week-corner" />
           {days.map((day) => (
-            <button key={day.id} type="button" className={day.id === selected.id ? 'day-tab is-on' : 'day-tab'} onClick={() => onPick(day)}>
+            <button key={day.id} type="button" className={day.id === selected.id ? 'day-tab is-on' : 'day-tab'} style={day.id === selected.id ? { background: dayColor(day.date), color: dayInk(day.date) } : undefined} onClick={() => onPick(day)}>
               <DayGlyph name={day.glyph} label={day.glyphLabel} />
               <span>{monthDayLabel(day.date)}</span>
               <small>{day.title}</small>

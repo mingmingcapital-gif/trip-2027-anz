@@ -74,8 +74,11 @@ p { margin: .2rem 0; }
 }
 .tabbar a:last-child { border-right: 0; }
 .tabbar a.is-on { background: var(--gold); color: #fff; }
+.segmented button, .map-toolbar button, .week-nav button, .row-actions button, .dock-menu button, .leg-actions button, .banner button, .date-switch > button {
+  color: var(--ink);
+}
 .segmented button, .map-toolbar button, .week-nav button, .row-actions button, .dock-menu button, .leg-actions button, .banner button {
-  border: 3px solid var(--ink); background: #fff; border-radius: 999px; padding: 6px 12px; text-decoration: none; color: inherit;
+  border: 3px solid var(--ink); background: #fff; border-radius: 999px; padding: 6px 12px; text-decoration: none; color: var(--ink);
 }
 .nav a.is-on, .segmented button.is-on { background: var(--gold); color: #fff; }
 .banner, .callout, .toast { border: 3px solid var(--ink); border-radius: 18px; padding: 10px 12px; background: #fff; }
@@ -88,6 +91,10 @@ p { margin: .2rem 0; }
 .map-head { background: var(--lodging); border-bottom: 3px solid var(--ink); border-radius: 25px 25px 0 0; padding: 12px 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: center; }
 .map-toolbar, .legend-row, .week-nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 12px; }
 .legend-row i, .legend i { display: inline-block; width: 14px; height: 8px; border-radius: 99px; margin-right: 4px; }
+.day-legend { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 8px; }
+.day-legend button { display: flex; align-items: center; justify-content: center; gap: 4px; border: 2px solid var(--ink); border-radius: 999px; background: #fff; color: var(--ink); padding: 3px 4px; font-size: 12px; min-width: 0; }
+.day-legend button i { width: 10px; height: 10px; border-radius: 50%; background: var(--day); border: 1px solid var(--ink); flex: none; }
+.day-legend button.is-on { background: var(--day); color: #fff; }
 .map-canvas { width: 100%; aspect-ratio: 3 / 4; height: auto; background: #ece7df; }
 .map-canvas .leaflet-container { height: 100%; width: 100%; background: #e7e2d8; font-family: inherit; }
 .map-canvas .leaflet-tile { filter: grayscale(0.72) sepia(0.18) hue-rotate(170deg) saturate(0.55) brightness(1.08); }
