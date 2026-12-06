@@ -91,12 +91,36 @@ export function formatDuration(min) {
   return m ? `${h} 小時 ${m} 分` : `${h} 小時`;
 }
 
-export function weekdayLabel(dateISO, timeZone) {
-  const utc = zonedToUtc(dateISO, '12:00', timeZone);
-  return new Intl.DateTimeFormat('zh-Hant', { timeZone, weekday: 'short' }).format(utc);
+const WEEKDAY = ['日', '一', '二', '三', '四', '五', '六'];
+
+/** Weekday character for a real calendar date. 2027-11-11 is Thursday, so 「四」. */
+export function weekdayChar(dateISO) {
+  const [year, month, day] = dateISO.split('-').map(Number);
+  return WEEKDAY[new Date(Date.UTC(year, month - 1, day)).getUTCDay()];
+}
+
+export function formatTripDate(dateISO) {
+  const [, month, day] = dateISO.split('-');
+  return `${Number(month)}/${Number(day)}（${weekdayChar(dateISO)}）`;
+}
+
+export function weekdayLabel(dateISO) {
+  return `（${weekdayChar(dateISO)}）`;
 }
 
 export function monthDayLabel(dateISO) {
-  const [, month, day] = dateISO.split('-');
-  return `${Number(month)}/${Number(day)}`;
+  return formatTripDate(dateISO);
+}
+
+/** Add weekdays to month/day mentions such as 11/13, without touching times like 11:50. */
+export function annotateDates(text) {
+  return String(text ?? '').replace(/(?<![\d/])(\d{1,2})\/(\d{1,2})(?![\d/（])/g, (full, month, day) => {
+    const monthNum = Number(month);
+    const dayNum = Number(day);
+    const probe = new Date(Date.UTC(2027, monthNum - 1, dayNum));
+    if (probe.getUTCFullYear() !== 2027 || probe.getUTCMonth() + 1 !== monthNum || probe.getUTCDate() !== dayNum) {
+      return full;
+    }
+    return formatTripDate(`2027-${pad(monthNum)}-${pad(dayNum)}`);
+  });
 }

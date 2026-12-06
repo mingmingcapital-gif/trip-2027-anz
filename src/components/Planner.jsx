@@ -3,7 +3,7 @@ import { useDraft } from '../state.jsx';
 import { MapPanel, SegmentEditor } from './MapPanel.jsx';
 import { DayGlyph } from './Illustrations.jsx';
 import { activityInterval } from '../lib/schedule.js';
-import { formatDuration, monthDayLabel, weekdayLabel, zonedParts, nowClock } from '../lib/time.js';
+import { annotateDates, formatDuration, monthDayLabel, zonedParts, nowClock } from '../lib/time.js';
 import { CATEGORY_LABEL, MODE_LABEL, ZONE_LABEL, dayColor, dayInk } from '../lib/labels.js';
 import { formatAmount } from '../lib/money.js';
 
@@ -169,7 +169,7 @@ export function Planner({ onEdit, onCreate }) {
           <div key={day.id} className="date-switch">
             <button type="button" onClick={() => chooseDay(seed.days[Math.max(0, seed.days.indexOf(day) - 1)])} aria-label="前一天">‹</button>
             <div>
-              <p className="date-pop">{monthDayLabel(day.date)} {weekdayLabel(day.date, day.timezone)} · {day.title}</p>
+              <p className="date-pop">{monthDayLabel(day.date)} · {day.title}</p>
               <small>{day.summary}</small>
             </div>
             <span className="glyph-slide"><DayGlyph name={day.glyph} label={day.glyphLabel} /></span>
@@ -239,9 +239,9 @@ export function Planner({ onEdit, onCreate }) {
             <li key={item.id}>
               <label>
                 <input type="checkbox" checked={Boolean(draft.checklistChecked?.[item.id])} onChange={() => toggleCheck(item.id)} />
-                <span>{item.text}</span>
+                <span>{annotateDates(item.text)}</span>
               </label>
-              <small>{item.meta}</small>
+              <small>{annotateDates(item.meta)}</small>
             </li>
           ))}
         </ul>

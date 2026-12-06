@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useDraft } from '../state.jsx';
 import { CATEGORY_LABEL, MODE_LABEL } from '../lib/labels.js';
+import { formatTripDate } from '../lib/time.js';
 
 export function ActivityDialog({ activity, onClose, onSave }) {
   const { seed } = useDraft();
@@ -64,7 +65,7 @@ export function ActivityDialog({ activity, onClose, onSave }) {
             const next = seed.days.find((item) => item.date === event.target.value);
             set({ date: event.target.value, timezone: next?.timezone || form.timezone });
           }}>
-            {seed.days.map((item) => <option key={item.id} value={item.date}>{item.date} {item.title}</option>)}
+            {seed.days.map((item) => <option key={item.id} value={item.date}>{formatTripDate(item.date)} {item.title}</option>)}
           </select>
         </label>
         <label>開始<input type="time" value={form.start} onChange={(event) => set({ start: event.target.value })} required /></label>

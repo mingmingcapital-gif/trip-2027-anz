@@ -92,7 +92,7 @@ p { margin: .2rem 0; }
 .map-toolbar, .legend-row, .week-nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 12px; }
 .legend-row i, .legend i { display: inline-block; width: 14px; height: 8px; border-radius: 99px; margin-right: 4px; }
 .day-legend { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 8px; }
-.day-legend button { display: flex; align-items: center; justify-content: center; gap: 4px; border: 2px solid var(--ink); border-radius: 999px; background: #fff; color: var(--ink); padding: 3px 4px; font-size: 12px; min-width: 0; }
+.day-legend button { display: flex; align-items: center; justify-content: center; gap: 3px; border: 2px solid var(--ink); border-radius: 999px; background: #fff; color: var(--ink); padding: 3px 2px; font-size: 11px; min-width: 0; white-space: nowrap; }
 .day-legend button i { width: 10px; height: 10px; border-radius: 50%; background: var(--day); border: 1px solid var(--ink); flex: none; }
 .day-legend button.is-on { background: var(--day); color: #fff; }
 .map-canvas { width: 100%; aspect-ratio: 3 / 4; height: auto; background: #ece7df; }
